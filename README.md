@@ -4,9 +4,15 @@ A research and educational prototype that segments glioma sub-regions from multi
 
 > **Not a medical device.** The model was trained and evaluated only on public research data. Its outputs are research predictions, not diagnoses.
 
-**Demo video:** [watch on Google Drive](https://drive.google.com/file/d/1bcbxWD_xpdGQr46E1CmHl-7ZYOQrxVjH/view?usp=sharing) (1920×1080, 2:40) is a screen recording of the real app running the deployed E3 model on held-out test patient BRATS_004. It was recorded with `scripts/demo/record.mjs` and assembled with `scripts/demo/build_video.mjs`. The inference wait is shortened in the edit.
+## Links
 
-**Trained model on Kaggle:** [dekuotaku/brain-tumor-swin-unet](https://www.kaggle.com/models/dekuotaku/brain-tumor-swin-unet) has the deployed E3 weights, model card and test results.
+| | |
+|---|---|
+| 🎬 **Demo video** (1920×1080, 2:40) | [Watch on Google Drive](https://drive.google.com/file/d/1bcbxWD_xpdGQr46E1CmHl-7ZYOQrxVjH/view?usp=sharing) |
+| 🧠 **Trained model** (weights, model card, test results) | [kaggle.com/models/dekuotaku/brain-tumor-swin-unet](https://www.kaggle.com/models/dekuotaku/brain-tumor-swin-unet) |
+| 💻 **Source code** | [github.com/dekuotaku123/multimodal-brain-tumor-segmentation](https://github.com/dekuotaku123/multimodal-brain-tumor-segmentation) |
+
+The demo is a screen recording of the real app running the deployed E3 model on held-out test patient BRATS_004, with the inference wait shortened. It was recorded with `scripts/demo/record.mjs` and `scripts/demo/build_video.mjs`.
 
 ## Why it matters
 
