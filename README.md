@@ -6,6 +6,8 @@ A research and educational prototype that segments glioma sub-regions from multi
 
 **Demo video:** [watch on Google Drive](https://drive.google.com/file/d/1bcbxWD_xpdGQr46E1CmHl-7ZYOQrxVjH/view?usp=sharing) (1920×1080, 2:40) is a screen recording of the real app running the deployed E3 model on held-out test patient BRATS_004. It was recorded with `scripts/demo/record.mjs` and assembled with `scripts/demo/build_video.mjs`. The inference wait is shortened in the edit.
 
+**Trained model on Kaggle:** [dekuotaku/brain-tumor-swin-unet](https://www.kaggle.com/models/dekuotaku/brain-tumor-swin-unet) has the deployed E3 weights, model card and test results.
+
 ## Why it matters
 
 Gliomas are the most common primary malignant brain tumours. Clinicians track three nested sub-regions on MRI:
