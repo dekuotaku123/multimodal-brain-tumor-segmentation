@@ -1,0 +1,12 @@
+flowchart LR
+  USER["Browser<br/>localhost:FRONTEND_PORT (8080)"] --> FE
+  subgraph Compose["docker compose"]
+    FE["frontend container<br/>nginx:1.27-alpine<br/>serves built React app<br/>proxies /api/ -> backend:8000"]
+    BE["backend container<br/>python:3.12-slim, CPU torch<br/>uvicorn 1 worker, non-root user<br/>HEALTHCHECK /health"]
+    V[("named volume 'results'<br/>/data/results")]
+  end
+  FE -->|"internal network"| BE
+  BE --> V
+  H1[("host: MODEL_DIR -> /models (read-only)")] --> BE
+  H2[("host: SAMPLES_HOST_DIR -> /data/samples (read-only)")] --> BE
+  USER2["Optional direct API access<br/>localhost:BACKEND_PORT (8000)/docs"] --> BE

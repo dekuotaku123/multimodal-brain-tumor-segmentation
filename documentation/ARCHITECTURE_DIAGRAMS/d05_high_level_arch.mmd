@@ -1,0 +1,20 @@
+flowchart LR
+  subgraph Client["User's machine"]
+    BR["Web browser<br/>React + TypeScript + Tailwind<br/>Plotly 3D"]
+  end
+  subgraph Server["Server / Docker host"]
+    NG["Static web server + reverse proxy<br/>nginx (Docker) or Vite dev server"]
+    API["FastAPI app (uvicorn, 1 worker)<br/>backend/app/main.py"]
+    SVC["InferenceService<br/>backend/app/service.py"]
+    ML["ML package src/<br/>preprocess · model · metrics · report"]
+    W[("model.pt<br/>read-only weights")]
+    R[("results/&lt;id&gt;/ folders<br/>files on disk")]
+    SM[("samples/<br/>optional demo cases")]
+  end
+  BR -->|"HTTP /api/*"| NG
+  NG -->|"proxy, /api stripped"| API
+  API --> SVC
+  SVC --> ML
+  ML --> W
+  SVC --> R
+  SVC --> SM

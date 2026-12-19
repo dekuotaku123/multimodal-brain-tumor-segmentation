@@ -1,0 +1,22 @@
+flowchart TB
+  IN["Input 12 x 192 x 192<br/>(3 slices x 4 modalities)"]
+  IN --> S0["stem0 ConvBlock 12->24<br/>24 x 192 x 192"]
+  S0 --> S1["stem1 conv stride 2 + ConvBlock<br/>32 x 96 x 96"]
+  IN --> PE["PatchEmbed 4x4 conv 12->48<br/>48 x 48 x 48 tokens"]
+  PE --> E1["Stage 1: 2 Swin blocks, C=48, 3 heads<br/>f1 48 x 48 x 48"]
+  E1 --> PM1["PatchMerging"] --> E2["Stage 2: C=96, 6 heads<br/>f2 96 x 24 x 24"]
+  E2 --> PM2["PatchMerging"] --> E3["Stage 3: C=192, 12 heads<br/>f3 192 x 12 x 12"]
+  E3 --> PM3["PatchMerging"] --> E4["Stage 4: C=384, 24 heads<br/>f4 384 x 6 x 6"]
+  E3 -.->|"E4/E5 only"| T3["TSA3"]
+  E4 -.->|"E4/E5 only"| T4["TSA4"]
+  E4 --> U4["up4 -> 192 x 12 x 12"]
+  E3 -->|"skip f3"| U4
+  U4 --> U3["up3 -> 96 x 24 x 24"]
+  E2 -->|"skip f2"| U3
+  U3 --> U2["up2 -> 48 x 48 x 48"]
+  E1 -->|"skip f1"| U2
+  U2 --> U1["up1 -> 32 x 96 x 96"]
+  S1 -->|"skip s1"| U1
+  U1 --> U0["up0 -> 24 x 192 x 192"]
+  S0 -->|"skip s0"| U0
+  U0 --> H["1x1 conv head -> 3 x 192 x 192<br/>WT, TC, ET logits"]

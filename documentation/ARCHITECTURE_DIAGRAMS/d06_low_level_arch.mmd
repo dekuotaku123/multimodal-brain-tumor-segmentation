@@ -1,0 +1,31 @@
+flowchart TB
+  subgraph FE["frontend/src"]
+    APP["App.tsx<br/>state + tabs"] --> UP["UploadPanel.tsx"]
+    APP --> SV["SliceViewer.tsx<br/>canvas + colorize()"]
+    APP --> M3["Mesh3D.tsx<br/>Plotly mesh3d (lazy)"]
+    APP --> RP["ResultPanels.tsx"]
+    UP & SV & M3 & RP --> APIT["api.ts<br/>fetch wrapper, types"]
+  end
+  subgraph BE["backend/app"]
+    MAIN["main.py<br/>routes, upload checks, errors"] --> SER["service.py<br/>InferenceService"]
+    MAIN --> CFG["config.py<br/>Settings from env vars"]
+  end
+  subgraph SRC["src (shared with training)"]
+    PRED["inference/predictor.py"] --> PREP["data/preprocess.py"]
+    PRED --> LAB["data/labels.py"]
+    PRED --> DS["data/dataset.py<br/>context_stack"]
+    PRED --> MOD["models/__init__.py build_model"]
+    MOD --> SU["models/swin_unet.py"] --> SW["models/swin.py"]
+    SU --> BL["models/blocks.py"]
+    SU --> TSA["attention/text_spatial.py"]
+    MOD --> UN["models/unet.py"]
+    MET["evaluation/metrics.py"]
+    REP["reporting/report.py"]
+    VIS["inference/visualize.py<br/>marching cubes"]
+  end
+  APIT -->|"HTTP JSON / PNG"| MAIN
+  SER --> PRED
+  SER --> MET
+  SER --> REP
+  SER --> VIS
+  SER --> LAB

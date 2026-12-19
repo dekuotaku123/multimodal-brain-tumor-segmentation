@@ -1,0 +1,7 @@
+flowchart LR
+  F["NIfTI files<br/>(.nii / .nii.gz)"] -->|"HTTP upload"| API["FastAPI backend"]
+  API -->|"4 arrays 240x240x155"| PRE["Preprocessing"]
+  PRE -->|"(slices, 4, 192, 192) float"| M["Swin-UNet model"]
+  M -->|"3 probability maps"| POST["Un-crop + threshold<br/>+ hierarchy"]
+  POST -->|"label map 0/1/2/4"| STORE[("results/&lt;id&gt;/ on disk")]
+  STORE -->|"PNG slices, mesh JSON,<br/>report JSON, NIfTI"| UI["React viewer"]

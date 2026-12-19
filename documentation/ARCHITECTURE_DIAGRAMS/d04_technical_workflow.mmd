@@ -1,0 +1,31 @@
+sequenceDiagram
+  autonumber
+  participant B as Browser (React)
+  participant P as Proxy (Vite dev / nginx)
+  participant A as FastAPI main.py
+  participant S as InferenceService
+  participant PR as Predictor
+  participant M as SwinUNet (PyTorch)
+  participant FS as results/<id>/
+  B->>P: POST /api/predict (multipart files)
+  P->>A: POST /predict (prefix /api stripped)
+  A->>A: _save_upload: extension, 200 MB limit, gzip + NIfTI header
+  A->>A: run_in_threadpool(load_separate_modalities)
+  A->>S: run_in_threadpool(service.run, vols, affine, zooms, label)
+  S->>S: label: msd_to_brats? validate, brats_to_regions
+  S->>PR: predict() inside threading.Lock
+  PR->>PR: preprocess_case: validate, resample?, brain mask, z-score, crop 192
+  loop batches of 16 axial slices
+    PR->>M: forward(12x192x192) under bf16 autocast (GPU)
+    M-->>PR: logits 3x192x192
+  end
+  PR->>PR: sigmoid, uncrop, >0.5, regions_to_brats, brats_to_regions
+  PR-->>S: probs, regions, labelmap, meta, timing
+  S->>S: case_metrics (if label), build_report
+  S->>FS: view.npy, pred.npy, gt.npy, prediction_seg.nii.gz, report.json, result.json
+  S->>S: _prune() keeps newest MAX_RESULTS
+  S-->>A: result dict
+  A-->>B: 200 JSON (prediction_id, metrics, volumes, timing)
+  B->>A: GET /results/<id>/report, /slice/.../N.png, /mesh
+  A->>FS: read files (mesh computed once, cached as mesh_pred.json)
+  A-->>B: JSON / PNG

@@ -8,9 +8,12 @@ frontend/dist/
 artifacts/checkpoints/**/last.pt
 artifacts/predictions/
 .env
-artifacts/samples/
 scripts/demo/node_modules/
 artifacts/checkpoints/E*/best.pt
 frontend/dist/
 scripts/demo/cards_data.json
 *.mp4
+
+# handbook build tooling
+documentation/_build/node_modules/
+documentation/_build/_*

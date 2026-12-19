@@ -1,0 +1,10 @@
+flowchart TD
+  A["Load: one 4D MSD file (FLAIR,T1,T1ce,T2)<br/>or 4 separate 3D files"] --> B["Validate: same shape, same affine,<br/>finite, not constant, label shape"]
+  B --> C{"Spacing ~1 mm?"}
+  C -->|"no"| C2["Resample: linear for images,<br/>nearest for labels"]
+  C -->|"yes"| D
+  C2 --> D["Brain mask = any modality != 0<br/>(needs >= 1000 voxels)"]
+  D --> E["Per modality z-score inside brain,<br/>clip to [-5, 5], background 0"]
+  E --> F["Crop 192 x 192 around brain box,<br/>keep only slices containing brain"]
+  F --> G["Store offsets y0, x0, z_min in CaseMeta<br/>(used later by uncrop)"]
+  G --> H["Output (Zk, 4, 192, 192) float32"]

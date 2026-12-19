@@ -1,0 +1,18 @@
+erDiagram
+  RESULTS_DIR ||--o{ PREDICTION_FOLDER : "one per prediction (max MAX_RESULTS=50)"
+  PREDICTION_FOLDER {
+    string name "prediction_id: 32 hex chars (uuid4)"
+    file result_json "summary returned by POST /predict"
+    file report_json "evidence-grounded report"
+    file view_npy "uint8 (4,X,Y,Z) windowed modalities"
+    file pred_npy "uint8 (X,Y,Z) BraTS labels 0/1/2/4"
+    file gt_npy "optional ground-truth label map"
+    file prediction_seg_nii_gz "downloadable segmentation"
+    file mesh_pred_json "lazy cache of 3D mesh"
+    file mesh_gt_json "lazy cache (if gt)"
+  }
+  SAMPLES_DIR ||--o{ SAMPLE_CASE : "optional demo cases"
+  SAMPLE_CASE {
+    file image_nii_gz "4D MSD image"
+    file label_nii_gz "MSD label"
+  }

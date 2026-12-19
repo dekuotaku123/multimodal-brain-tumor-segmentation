@@ -1,0 +1,11 @@
+flowchart TD
+  A["Predictor.predict(vols, affine, zooms)"] --> B["preprocess_case -> img (Zk,4,192,192), meta"]
+  B --> C["predict_slices: for each batch of 16 slices<br/>context_stack z-1,z,z+1 -> 12 channels"]
+  C --> D["model(x) under bf16 autocast on GPU"]
+  D --> E["sigmoid -> probabilities (3, Zk, 192, 192)"]
+  E --> F["uncrop -> (3, 240, 240, 155)"]
+  F --> G["threshold > 0.5 (fixed, not tuned)"]
+  G --> H["regions_to_brats: ET->4, TC->1, WT->2"]
+  H --> I["brats_to_regions: nested WT, TC, ET"]
+  I --> J["Return probs, regions, labelmap, meta, timing"]
+  J --> K["Deterministic code afterwards:<br/>metrics, report text, PNGs, meshes"]

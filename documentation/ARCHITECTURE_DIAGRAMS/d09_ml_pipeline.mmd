@@ -1,0 +1,15 @@
+flowchart TD
+  A["Download MSD Task01 tar (7.6 GB)<br/>public S3"] --> B["verify_download.py<br/>multipart ETag + size"]
+  B --> C["prepare_data.py<br/>validate, map labels, preprocess,<br/>float16 cache, index.json"]
+  C --> D["split.json<br/>339 / 73 / 72 patients, seed 42"]
+  C --> E[("data_cache/ ~21 GB")]
+  T["make_text_embeddings.py<br/>frozen BiomedBERT, 98x768"] --> F
+  D --> F["train.py + trainer.py<br/>E1..E5 configs"]
+  E --> F
+  F --> G["best.pt / last.pt<br/>train_log.jsonl"]
+  G --> H["evaluate.py<br/>original grid, per patient<br/>val (73) + test (72)"]
+  H --> I["paired_stats.py<br/>bootstrap 10k"]
+  H --> J["make_figures.py"]
+  H --> K{"Choose model on<br/>full validation Dice"}
+  K -->|"E3"| L["export_model.py<br/>deploy/model.pt + model_card.json"]
+  L --> M["FastAPI backend / Docker"]

@@ -219,7 +219,7 @@ Inputs must be co-registered, skull-stripped and BraTS-like (same grid for all m
 ### Backend and frontend (development)
 ```bash
 python scripts/export_model.py artifacts/checkpoints/E3_swinunet_dicefocal/best.pt   # -> artifacts/checkpoints/deploy/model.pt
-python scripts/make_samples.py --n 5          # optional demo cases from the held-out TEST split
+python scripts/make_samples.py --n 5          # recreate demo cases (5 are already committed)
 uvicorn backend.app.main:app --port 8000      # docs at http://localhost:8000/docs
 cd frontend && npm install && npm run dev     # http://localhost:5173 (proxies /api -> :8000)
 ```

@@ -1,0 +1,14 @@
+flowchart TD
+  U1["1. User opens the web app"] --> U2["2. App calls /health, /model/info, /samples"]
+  U2 --> U3{"3. Choose input"}
+  U3 -->|"bundled test case"| U4a["POST /predict/sample/{name}"]
+  U3 -->|"own files"| U4b["POST /predict (4 NIfTI files or one 4D file,<br/>optional ground-truth label)"]
+  U4a --> U5["4. Backend loads volumes"]
+  U4b --> U5v["4a. Upload checks: extension, size limit,<br/>gzip + NIfTI header"] --> U5
+  U5 --> U6["5. Validate + preprocess<br/>(shape, affine, NaN, z-score, crop)"]
+  U6 --> U7["6. Model predicts every axial slice (2.5D)"]
+  U7 --> U8["7. Paste back into 240x240x155 grid,<br/>threshold 0.5, enforce ET in TC in WT"]
+  U8 --> U9["8. Metrics (if label given), report,<br/>files saved under results/&lt;id&gt;/"]
+  U9 --> U10["9. JSON result returned to browser"]
+  U10 --> U11["10. Browser fetches report, slice PNGs, meshes"]
+  U11 --> U12["11. User explores 2D viewer, 3D tumour, report;<br/>downloads segmentation NIfTI"]

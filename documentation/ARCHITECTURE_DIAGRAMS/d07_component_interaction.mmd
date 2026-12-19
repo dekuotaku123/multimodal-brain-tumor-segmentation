@@ -1,0 +1,19 @@
+sequenceDiagram
+  participant App as App.tsx
+  participant SV as SliceViewer
+  participant M3 as Mesh3D
+  participant API as FastAPI
+  participant SVC as InferenceService
+  App->>API: GET /health, /model/info, /samples (on page load)
+  App->>API: POST /predict or /predict/sample/{name}
+  API-->>App: PredictionResult JSON
+  App->>App: location.hash = prediction_id
+  App->>API: GET /results/{id}/report
+  API->>SVC: report(id) reads report.json
+  SV->>API: GET /results/{id}/slice/flair/axial/77.png
+  SV->>API: GET /results/{id}/slice/pred/axial/77.png
+  API->>SVC: slice_png: np.load(mmap) -> rot90 -> PNG
+  SV->>SV: colorize label PNG (0/1/2/4) to RGBA, draw on canvas
+  M3->>API: GET /results/{id}/mesh?source=pred
+  API->>SVC: meshes(): cached mesh_pred.json or marching cubes
+  API-->>M3: vertices + faces per region

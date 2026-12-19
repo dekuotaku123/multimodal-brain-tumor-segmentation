@@ -1,0 +1,2 @@
+Cases from the Medical Segmentation Decathlon Task01_BrainTumour (BraTS 2016/2017), CC-BY-SA 4.0.
+http://medicaldecathlon.com/ — held-out test split of this project (never used for training).

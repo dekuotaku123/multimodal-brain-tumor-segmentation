@@ -1,0 +1,11 @@
+flowchart LR
+  F["Feature map F<br/>B x C x H x W"] --> X["flatten -> X<br/>B x HW x C"]
+  T["Text tokens T<br/>98 x 768 (frozen BiomedBERT)<br/>or learned tokens (E5)"] --> TP["Linear 768->C + LayerNorm"]
+  X --> Q["Q = Linear(LN(X))"]
+  TP --> KV["K, V = Linear(T')"]
+  Q --> ATT["softmax(Q K^T / sqrt(d)) V<br/>8 heads, masked"]
+  KV --> ATT
+  ATT --> O["Linear out"] --> G1["X1 = X + tanh(g1) * out<br/>g1 starts at 0.1"]
+  X --> G1
+  G1 --> FF["X2 = X1 + tanh(g2) * MLP(LN(X1))"]
+  FF --> R["reshape -> B x C x H x W<br/>to decoder"]

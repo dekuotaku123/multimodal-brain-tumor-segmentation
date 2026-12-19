@@ -1,0 +1,20 @@
+flowchart TD
+  S["Start / resume from last.pt"] --> E["For each epoch"]
+  E --> R["resample(): draw 6000 slices,<br/>60% containing tumour"]
+  R --> L["ThreadedBatchLoader: batches of 16,<br/>read via seek+read, prefetch in threads"]
+  L --> AUG["gpu_augment: flips + intensity scale/shift"]
+  AUG --> FW["forward under bf16 autocast"]
+  FW --> LS["loss = Dice + Focal (or Dice + BCE)"]
+  LS --> BW["backward (loss / 2)"]
+  BW --> ST{"every 2 batches"}
+  ST --> OPT["clip grad 1.0, AdamW step,<br/>warmup+cosine LR step"]
+  OPT --> L
+  L -->|"epoch done"| V["validate_cases: 25 val patients,<br/>per-patient 3D Dice"]
+  V --> B{"mean Dice improved?"}
+  B -->|"yes"| SB["save best.pt, reset patience"]
+  B -->|"no"| P["bad_epochs += 1"]
+  SB --> SL["atomic save last.pt + log line"]
+  P --> SL
+  SL --> X{"bad_epochs >= 8<br/>or 40 epochs?"}
+  X -->|"no"| E
+  X -->|"yes"| END["stop; train_summary.json"]

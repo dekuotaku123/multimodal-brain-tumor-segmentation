@@ -2,3 +2,4 @@
 *.pt binary
 *.png binary
 *.nii.gz binary
+*.pdf binary

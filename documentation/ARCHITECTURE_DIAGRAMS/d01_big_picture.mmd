@@ -1,0 +1,6 @@
+flowchart LR
+  A["4 MRI scans of one patient<br/>T1 · T1ce · T2 · FLAIR"] --> B["Clean-up<br/>(check, normalise, crop)"]
+  B --> C["Trained neural network<br/>looks at every slice"]
+  C --> D["Colour map of the tumour<br/>WT yellow · TC red · ET blue"]
+  D --> E["Measurements report<br/>volumes, extent, slices"]
+  D --> F["2D slice viewer<br/>+ 3D tumour model"]

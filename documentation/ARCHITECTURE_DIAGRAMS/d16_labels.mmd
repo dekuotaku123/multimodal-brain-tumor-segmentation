@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph MSD["MSD file labels"]
+    m0["0 background"]; m1["1 edema"]; m2["2 non-enhancing tumour"]; m3["3 enhancing tumour"]
+  end
+  subgraph BRATS["BraTS labels (used internally)"]
+    b0["0 background"]; b2["2 edema (ED)"]; b1["1 necrotic / non-enhancing (NCR/NET)"]; b4["4 enhancing (ET)"]
+  end
+  m0 --> b0
+  m1 --> b2
+  m2 --> b1
+  m3 --> b4
+  subgraph REG["Evaluation regions (nested)"]
+    WT["WT = 1 + 2 + 4"]; TC["TC = 1 + 4"]; ET["ET = 4"]
+  end
+  b1 --> WT & TC
+  b2 --> WT
+  b4 --> WT & TC & ET
