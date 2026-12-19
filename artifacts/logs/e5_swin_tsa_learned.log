@@ -1,0 +1,43 @@
+[E5_swinunet_tsa_learned_notext] params=9.01M device=cuda steps/epoch=188 val_cases=25
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  rec["tsa_gates"] = [float(torch.tanh(g)) for g in (self.model.tsa3.gate_attn, self.model.tsa3.gate_ff,
+ep   0 loss 1.0605 vloss 0.9535 | val Dice WT 0.692 TC 0.634 ET 0.574 mean 0.6336 * | 160s mem 1.22GB
+ep   1 loss 0.9128 vloss 0.8252 | val Dice WT 0.832 TC 0.712 ET 0.614 mean 0.7193 * | 145s mem 1.22GB
+ep   2 loss 0.7096 vloss 0.4714 | val Dice WT 0.887 TC 0.742 ET 0.770 mean 0.7994 * | 148s mem 1.22GB
+ep   3 loss 0.3604 vloss 0.2231 | val Dice WT 0.881 TC 0.790 ET 0.823 mean 0.8311 * | 134s mem 1.22GB
+ep   4 loss 0.2189 vloss 0.1809 | val Dice WT 0.893 TC 0.786 ET 0.823 mean 0.8338 * | 171s mem 1.22GB
+Resumed from epoch 4 (best=0.8338)
+[E5_swinunet_tsa_learned_notext] params=9.01M device=cuda steps/epoch=188 val_cases=25
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  rec["tsa_gates"] = [float(torch.tanh(g)) for g in (self.model.tsa3.gate_attn, self.model.tsa3.gate_ff,
+ep   5 loss 0.1860 vloss 0.1556 | val Dice WT 0.895 TC 0.794 ET 0.789 mean 0.8264 | 61s mem 1.22GB
+ep   6 loss 0.1747 vloss 0.1616 | val Dice WT 0.898 TC 0.783 ET 0.771 mean 0.8174 | 58s mem 1.22GB
+ep   7 loss 0.1644 vloss 0.1500 | val Dice WT 0.905 TC 0.788 ET 0.792 mean 0.8283 | 58s mem 1.22GB
+ep   8 loss 0.1600 vloss 0.1544 | val Dice WT 0.888 TC 0.797 ET 0.797 mean 0.8270 | 59s mem 1.22GB
+ep   9 loss 0.1559 vloss 0.1499 | val Dice WT 0.891 TC 0.785 ET 0.780 mean 0.8186 | 64s mem 1.22GB
+Resumed from epoch 9 (best=0.8338)
+[E5_swinunet_tsa_learned_notext] params=9.01M device=cuda steps/epoch=188 val_cases=25
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  rec["tsa_gates"] = [float(torch.tanh(g)) for g in (self.model.tsa3.gate_attn, self.model.tsa3.gate_ff,
+ep  10 loss 0.1480 vloss 0.1298 | val Dice WT 0.907 TC 0.817 ET 0.835 mean 0.8531 * | 62s mem 1.22GB
+ep  11 loss 0.1509 vloss 0.1292 | val Dice WT 0.909 TC 0.821 ET 0.831 mean 0.8537 * | 59s mem 1.22GB
+ep  12 loss 0.1411 vloss 0.1334 | val Dice WT 0.903 TC 0.817 ET 0.834 mean 0.8512 | 59s mem 1.22GB
+ep  13 loss 0.1421 vloss 0.1362 | val Dice WT 0.908 TC 0.814 ET 0.818 mean 0.8470 | 73s mem 1.22GB
+ep  14 loss 0.1375 vloss 0.1278 | val Dice WT 0.910 TC 0.825 ET 0.848 mean 0.8610 * | 63s mem 1.22GB
+ep  15 loss 0.1391 vloss 0.1272 | val Dice WT 0.914 TC 0.822 ET 0.836 mean 0.8572 | 66s mem 1.22GB
+ep  16 loss 0.1345 vloss 0.1260 | val Dice WT 0.905 TC 0.822 ET 0.844 mean 0.8568 | 59s mem 1.22GB
+ep  17 loss 0.1336 vloss 0.1237 | val Dice WT 0.910 TC 0.825 ET 0.841 mean 0.8588 | 59s mem 1.22GB
+ep  18 loss 0.1379 vloss 0.1228 | val Dice WT 0.911 TC 0.824 ET 0.838 mean 0.8578 | 59s mem 1.22GB
+ep  19 loss 0.1367 vloss 0.1241 | val Dice WT 0.911 TC 0.823 ET 0.798 mean 0.8439 | 59s mem 1.22GB
+ep  20 loss 0.1317 vloss 0.1231 | val Dice WT 0.907 TC 0.826 ET 0.848 mean 0.8606 | 59s mem 1.22GB
+ep  21 loss 0.1298 vloss 0.1255 | val Dice WT 0.914 TC 0.827 ET 0.841 mean 0.8608 | 59s mem 1.22GB
+ep  22 loss 0.1298 vloss 0.1262 | val Dice WT 0.911 TC 0.831 ET 0.832 mean 0.8579 | 60s mem 1.22GB
+Early stopping at epoch 22
+{
+  "name": "E5_swinunet_tsa_learned_notext",
+  "best_val_mean_dice": 0.8610054291719945,
+  "params": 9012977,
+  "epochs_run": 23,
+  "wall_time_s_this_session": 1143.4907457828522,
+  "total_train_time_s": 2604.2539932727814
+}

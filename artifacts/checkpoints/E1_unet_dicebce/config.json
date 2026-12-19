@@ -1,0 +1,33 @@
+{
+  "data": {
+    "cache_dir": "data_cache",
+    "split": "configs/split.json",
+    "context": 1,
+    "crop": 192
+  },
+  "train": {
+    "seed": 42,
+    "epochs": 40,
+    "samples_per_epoch": 6000,
+    "tumor_fraction": 0.6,
+    "batch_size": 16,
+    "grad_accum": 2,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "warmup_steps": 200,
+    "grad_clip": 1.0,
+    "patience": 8,
+    "val_cases": 25,
+    "num_workers": 4,
+    "amp": true
+  },
+  "loss": {
+    "name": "dice_bce"
+  },
+  "name": "E1_unet_dicebce",
+  "model": {
+    "name": "unet",
+    "base": 32,
+    "levels": 5
+  }
+}

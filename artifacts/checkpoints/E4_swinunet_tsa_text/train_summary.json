@@ -1,0 +1,8 @@
+{
+  "name": "E4_swinunet_tsa_text",
+  "best_val_mean_dice": 0.8566110061151457,
+  "params": 8937713,
+  "epochs_run": 20,
+  "wall_time_s_this_session": 1676.3050200939178,
+  "total_train_time_s": 1667.3175678253174
+}

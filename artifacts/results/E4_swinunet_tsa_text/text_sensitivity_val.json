@@ -1,0 +1,1784 @@
+{
+ "summary": {
+  "zero_tokens": {
+   "voxels_changed_frac_of_WT": 0.002398081359871766,
+   "mean_abs_prob_diff": 7.5664310259850175e-06,
+   "dice_WT": 0.8894612166972747,
+   "dice_TC": 0.7788967878361299,
+   "dice_ET": 0.7540068819420158
+  },
+  "shuffled_tokens": {
+   "voxels_changed_frac_of_WT": 0.0008235111665537027,
+   "mean_abs_prob_diff": 2.571935818364119e-06,
+   "dice_WT": 0.8895615369763807,
+   "dice_TC": 0.7789535227552842,
+   "dice_ET": 0.7539506713941413
+  },
+  "random_tokens": {
+   "voxels_changed_frac_of_WT": 0.0046611784160547004,
+   "mean_abs_prob_diff": 1.4496654984375784e-05,
+   "dice_WT": 0.8893513530656187,
+   "dice_TC": 0.7788732183551486,
+   "dice_ET": 0.7539697176145416
+  },
+  "reference_dice": {
+   "WT": 0.8895851054176203,
+   "TC": 0.7789650719970805,
+   "ET": 0.7540107026608942
+  }
+ },
+ "cases": [
+  {
+   "case_id": "BRATS_024",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.002517565742796329,
+    "mean_abs_prob_diff": 4.727272425952833e-06,
+    "dice_WT": 0.7953139113202206,
+    "dice_TC": 0.5263962105584842,
+    "dice_ET": 0.0
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009383654132240863,
+    "mean_abs_prob_diff": 1.7579573068360332e-06,
+    "dice_WT": 0.7956832591393498,
+    "dice_TC": 0.5268957073991889,
+    "dice_ET": 0.0
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.00501224452429451,
+    "mean_abs_prob_diff": 9.030094588524662e-06,
+    "dice_WT": 0.7950196733681885,
+    "dice_TC": 0.5259710586443259,
+    "dice_ET": 0.0
+   }
+  },
+  {
+   "case_id": "BRATS_029",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.004556174957118353,
+    "mean_abs_prob_diff": 6.068102265999187e-06,
+    "dice_WT": 0.8151298476914489,
+    "dice_TC": 0.22798221549522277,
+    "dice_ET": 1.0
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0013936535162950257,
+    "mean_abs_prob_diff": 1.4433601336349966e-06,
+    "dice_WT": 0.8155386335800628,
+    "dice_TC": 0.2273114412794549,
+    "dice_ET": 1.0
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.01061320754716981,
+    "mean_abs_prob_diff": 1.3093890629534144e-05,
+    "dice_WT": 0.8138326084650472,
+    "dice_TC": 0.22999149579514316,
+    "dice_ET": 1.0
+   }
+  },
+  {
+   "case_id": "BRATS_034",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006930850715095206,
+    "mean_abs_prob_diff": 6.707103239023127e-06,
+    "dice_WT": 0.9584304855516617,
+    "dice_TC": 0.7979721790352458,
+    "dice_ET": 0.20498301245753114
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003699575719544062,
+    "mean_abs_prob_diff": 3.541061687428737e-06,
+    "dice_WT": 0.9584429125336883,
+    "dice_TC": 0.7977520593292105,
+    "dice_ET": 0.20533182076006806
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0011941668461819442,
+    "mean_abs_prob_diff": 1.1702825759130064e-05,
+    "dice_WT": 0.9584626624660875,
+    "dice_TC": 0.7981266414970453,
+    "dice_ET": 0.20428893905191872
+   }
+  },
+  {
+   "case_id": "BRATS_036",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.002023437432731468,
+    "mean_abs_prob_diff": 1.036150297295535e-05,
+    "dice_WT": 0.9531008934955033,
+    "dice_TC": 0.8893168768931687,
+    "dice_ET": 0.8763376440937074
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00046496009092552887,
+    "mean_abs_prob_diff": 2.373227289353963e-06,
+    "dice_WT": 0.952945801929013,
+    "dice_TC": 0.8890618354252826,
+    "dice_ET": 0.875821858330232
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.00403826449340876,
+    "mean_abs_prob_diff": 2.1487698177224956e-05,
+    "dice_WT": 0.9533079784344046,
+    "dice_TC": 0.8895553126721888,
+    "dice_ET": 0.8769091059192603
+   }
+  },
+  {
+   "case_id": "BRATS_037",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015713387806411063,
+    "mean_abs_prob_diff": 5.543689894693671e-06,
+    "dice_WT": 0.9298718234698605,
+    "dice_TC": 0.9076344513406917,
+    "dice_ET": 0.8762410133515919
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0004714016341923319,
+    "mean_abs_prob_diff": 2.203880512752221e-06,
+    "dice_WT": 0.9300678092186203,
+    "dice_TC": 0.9076064521061081,
+    "dice_ET": 0.8762377650315327
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0028284098051539913,
+    "mean_abs_prob_diff": 1.0486094652151223e-05,
+    "dice_WT": 0.929503229863374,
+    "dice_TC": 0.9076706716805772,
+    "dice_ET": 0.8764012893288073
+   }
+  },
+  {
+   "case_id": "BRATS_052",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0012618888703487402,
+    "mean_abs_prob_diff": 5.050109393778257e-06,
+    "dice_WT": 0.9580525881158642,
+    "dice_TC": 0.893655672084746,
+    "dice_ET": 0.893412777226084
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005527281828800267,
+    "mean_abs_prob_diff": 2.198154106736183e-06,
+    "dice_WT": 0.9581925897864907,
+    "dice_TC": 0.8937015360561178,
+    "dice_ET": 0.8935864885748979
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.00205448022693142,
+    "mean_abs_prob_diff": 9.223623237630818e-06,
+    "dice_WT": 0.957939354417998,
+    "dice_TC": 0.8936210646339661,
+    "dice_ET": 0.8932627632594553
+   }
+  },
+  {
+   "case_id": "BRATS_071",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0038140414416435635,
+    "mean_abs_prob_diff": 9.638594747229945e-06,
+    "dice_WT": 0.8818892612095102,
+    "dice_TC": 0.6070591792003628,
+    "dice_ET": 0.6507782101167315
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006890915209692152,
+    "mean_abs_prob_diff": 2.0789236714335857e-06,
+    "dice_WT": 0.8821372362607952,
+    "dice_TC": 0.6064007280448961,
+    "dice_ET": 0.6513895660653339
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.00796461595166744,
+    "mean_abs_prob_diff": 2.0174131350358948e-05,
+    "dice_WT": 0.8816710881671088,
+    "dice_TC": 0.6065758784139643,
+    "dice_ET": 0.648936170212766
+   }
+  },
+  {
+   "case_id": "BRATS_074",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0012907796308970617,
+    "mean_abs_prob_diff": 8.573205377615523e-06,
+    "dice_WT": 0.9184559950150661,
+    "dice_TC": 0.07086798641208855,
+    "dice_ET": 0.014716703458425313
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00043826471188597915,
+    "mean_abs_prob_diff": 3.0089963729551528e-06,
+    "dice_WT": 0.9185241843685443,
+    "dice_TC": 0.07079126555529466,
+    "dice_ET": 0.014749262536873156
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.002017218399913548,
+    "mean_abs_prob_diff": 1.3775214029010385e-05,
+    "dice_WT": 0.9184523522896904,
+    "dice_TC": 0.07099000058476113,
+    "dice_ET": 0.014705882352941176
+   }
+  },
+  {
+   "case_id": "BRATS_084",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001995637443727665,
+    "mean_abs_prob_diff": 2.3448258161806734e-06,
+    "dice_WT": 0.8065749694676357,
+    "dice_TC": 0.6149552122549656,
+    "dice_ET": 0.585671838890723
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.001067433981528751,
+    "mean_abs_prob_diff": 1.1231245480303187e-06,
+    "dice_WT": 0.8067048504025314,
+    "dice_TC": 0.6145853626858887,
+    "dice_ET": 0.5852691841902455
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.002970251079036525,
+    "mean_abs_prob_diff": 3.913223736162763e-06,
+    "dice_WT": 0.8062862862862863,
+    "dice_TC": 0.6150451093658726,
+    "dice_ET": 0.5861386138613861
+   }
+  },
+  {
+   "case_id": "BRATS_088",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0022061859216954516,
+    "mean_abs_prob_diff": 1.8442473447066732e-05,
+    "dice_WT": 0.9285122463203472,
+    "dice_TC": 0.7851241000531513,
+    "dice_ET": 0.9062890879071397
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0007784008807541458,
+    "mean_abs_prob_diff": 5.1049041758233216e-06,
+    "dice_WT": 0.9283666325241979,
+    "dice_TC": 0.7857448164068486,
+    "dice_ET": 0.9065247493368479
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.004227447877244891,
+    "mean_abs_prob_diff": 3.592687062337063e-05,
+    "dice_WT": 0.9286752088449564,
+    "dice_TC": 0.7844846301671665,
+    "dice_ET": 0.9060145362405815
+   }
+  },
+  {
+   "case_id": "BRATS_099",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001726607412639551,
+    "mean_abs_prob_diff": 7.107705187081592e-06,
+    "dice_WT": 0.9422970321846726,
+    "dice_TC": 0.7363784490322118,
+    "dice_ET": 0.8176248821866164
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00042184158376989034,
+    "mean_abs_prob_diff": 2.1820396796101704e-06,
+    "dice_WT": 0.9423093614682084,
+    "dice_TC": 0.7365986589694862,
+    "dice_ET": 0.8176604603660932
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0031981478211391685,
+    "mean_abs_prob_diff": 1.391568821418332e-05,
+    "dice_WT": 0.9420296139965404,
+    "dice_TC": 0.7361153343946196,
+    "dice_ET": 0.8172684458398745
+   }
+  },
+  {
+   "case_id": "BRATS_108",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0030243845559620457,
+    "mean_abs_prob_diff": 1.5482213711948134e-05,
+    "dice_WT": 0.8602947985800278,
+    "dice_TC": 0.6422499291584018,
+    "dice_ET": 0.5894831866395848
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0010348496552930373,
+    "mean_abs_prob_diff": 4.116835043532774e-06,
+    "dice_WT": 0.8605155849371351,
+    "dice_TC": 0.6434683804992366,
+    "dice_ET": 0.590124387485865
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.006209097931758224,
+    "mean_abs_prob_diff": 3.280008604633622e-05,
+    "dice_WT": 0.8598065259886722,
+    "dice_TC": 0.6399435924554909,
+    "dice_ET": 0.5893393393393394
+   }
+  },
+  {
+   "case_id": "BRATS_109",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0007146873004831286,
+    "mean_abs_prob_diff": 3.188314167346107e-06,
+    "dice_WT": 0.9621960441149194,
+    "dice_TC": 0.8962124127315706,
+    "dice_ET": 0.9543931764464084
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003906957242641103,
+    "mean_abs_prob_diff": 1.8876926333177835e-06,
+    "dice_WT": 0.9621847340660804,
+    "dice_TC": 0.8963422177624435,
+    "dice_ET": 0.9544538989600033
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0010958538607407971,
+    "mean_abs_prob_diff": 5.337582479114644e-06,
+    "dice_WT": 0.9621823162380155,
+    "dice_TC": 0.8963091213895072,
+    "dice_ET": 0.9543380872138424
+   }
+  },
+  {
+   "case_id": "BRATS_117",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.002680978121476377,
+    "mean_abs_prob_diff": 2.0156037862761877e-05,
+    "dice_WT": 0.9089701980293511,
+    "dice_TC": 0.7642318486882246,
+    "dice_ET": 0.730233470669021
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006291103895161173,
+    "mean_abs_prob_diff": 5.302301360643469e-06,
+    "dice_WT": 0.9086269581219983,
+    "dice_TC": 0.7635672548904653,
+    "dice_ET": 0.731117230527144
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.005129669329900649,
+    "mean_abs_prob_diff": 4.0180679206969216e-05,
+    "dice_WT": 0.9093093685482371,
+    "dice_TC": 0.7648823021666935,
+    "dice_ET": 0.7295499021526419
+   }
+  },
+  {
+   "case_id": "BRATS_118",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0019171744628761218,
+    "mean_abs_prob_diff": 6.5552585510886274e-06,
+    "dice_WT": 0.9007999795858479,
+    "dice_TC": 0.9173929581424579,
+    "dice_ET": 0.8638884569532991
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.000954086821900793,
+    "mean_abs_prob_diff": 2.8132392344559776e-06,
+    "dice_WT": 0.9008513046104888,
+    "dice_TC": 0.917226320838985,
+    "dice_ET": 0.8637353520688582
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0030422768471930948,
+    "mean_abs_prob_diff": 1.2270797924429644e-05,
+    "dice_WT": 0.900860071509653,
+    "dice_TC": 0.9172922384999503,
+    "dice_ET": 0.86377773170226
+   }
+  },
+  {
+   "case_id": "BRATS_127",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0011625751882866338,
+    "mean_abs_prob_diff": 3.0009371130290674e-06,
+    "dice_WT": 0.9577100804381311,
+    "dice_TC": 0.9073512510558164,
+    "dice_ET": 0.8678316365294029
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008255968728412326,
+    "mean_abs_prob_diff": 1.6355752450181171e-06,
+    "dice_WT": 0.9577228536217992,
+    "dice_TC": 0.90749435603385,
+    "dice_ET": 0.8679818828464602
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.002139812303078297,
+    "mean_abs_prob_diff": 5.298158612276893e-06,
+    "dice_WT": 0.9578487003705891,
+    "dice_TC": 0.907228482046455,
+    "dice_ET": 0.8679486011118199
+   }
+  },
+  {
+   "case_id": "BRATS_135",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0018303349049500132,
+    "mean_abs_prob_diff": 1.2129173228458967e-05,
+    "dice_WT": 0.9114505857195984,
+    "dice_TC": 0.7518012509787017,
+    "dice_ET": 0.7007616974972797
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005618433094308586,
+    "mean_abs_prob_diff": 4.042251930513885e-06,
+    "dice_WT": 0.9113991745625762,
+    "dice_TC": 0.7517300885734913,
+    "dice_ET": 0.7014721919302072
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.003562202425772969,
+    "mean_abs_prob_diff": 2.306737587787211e-05,
+    "dice_WT": 0.9114551263433053,
+    "dice_TC": 0.751662990659133,
+    "dice_ET": 0.7002580469917153
+   }
+  },
+  {
+   "case_id": "BRATS_137",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0013567644398501098,
+    "mean_abs_prob_diff": 7.277428267116193e-06,
+    "dice_WT": 0.9451063651474306,
+    "dice_TC": 0.8767838576764604,
+    "dice_ET": 0.9111310943425734
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006819715438400023,
+    "mean_abs_prob_diff": 3.407834583413205e-06,
+    "dice_WT": 0.944974956864334,
+    "dice_TC": 0.8767623538113068,
+    "dice_ET": 0.911131533152142
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0020818078706694807,
+    "mean_abs_prob_diff": 1.2130408322263975e-05,
+    "dice_WT": 0.945150567070786,
+    "dice_TC": 0.8768979642120176,
+    "dice_ET": 0.9111058989093468
+   }
+  },
+  {
+   "case_id": "BRATS_138",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.019736577113626294,
+    "mean_abs_prob_diff": 1.7538392057758756e-05,
+    "dice_WT": 0.57269212435782,
+    "dice_TC": 0.29492488834754366,
+    "dice_ET": 0.5803432137285491
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0033834132194787933,
+    "mean_abs_prob_diff": 2.342568450330873e-06,
+    "dice_WT": 0.5751178083650595,
+    "dice_TC": 0.2980263157894737,
+    "dice_ET": 0.5805843543826579
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.03778144761751319,
+    "mean_abs_prob_diff": 3.355551234562881e-05,
+    "dice_WT": 0.5713002114164905,
+    "dice_TC": 0.29384577961566527,
+    "dice_ET": 0.5781784271059994
+   }
+  },
+  {
+   "case_id": "BRATS_139",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.00270376610405464,
+    "mean_abs_prob_diff": 9.663493983680382e-06,
+    "dice_WT": 0.854523908726401,
+    "dice_TC": 0.8123120226083601,
+    "dice_ET": 0.8593815734118637
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009382471928249312,
+    "mean_abs_prob_diff": 3.122280077150208e-06,
+    "dice_WT": 0.8545555910387495,
+    "dice_TC": 0.8126398527925124,
+    "dice_ET": 0.8593893812291267
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.005104871823327045,
+    "mean_abs_prob_diff": 1.929623613250442e-05,
+    "dice_WT": 0.8543864677348706,
+    "dice_TC": 0.8118775945375768,
+    "dice_ET": 0.8592308298940616
+   }
+  },
+  {
+   "case_id": "BRATS_149",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0020283172097961383,
+    "mean_abs_prob_diff": 1.1001611710526049e-05,
+    "dice_WT": 0.9156115457157182,
+    "dice_TC": 0.5508474576271186,
+    "dice_ET": 0.30735455543358947
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0004199250473406068,
+    "mean_abs_prob_diff": 2.9945099413453136e-06,
+    "dice_WT": 0.9158047281210934,
+    "dice_TC": 0.55153346254703,
+    "dice_ET": 0.3067619571192963
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.004223019815708366,
+    "mean_abs_prob_diff": 2.1873962396057323e-05,
+    "dice_WT": 0.9151918313140912,
+    "dice_TC": 0.55042958006068,
+    "dice_ET": 0.3075233388248215
+   }
+  },
+  {
+   "case_id": "BRATS_162",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.002481718010654843,
+    "mean_abs_prob_diff": 8.588958735344931e-06,
+    "dice_WT": 0.9044310927525347,
+    "dice_TC": 0.6525470514429109,
+    "dice_ET": 0.6824577529519904
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0011801947872891918,
+    "mean_abs_prob_diff": 3.2261468732031062e-06,
+    "dice_WT": 0.904456729697055,
+    "dice_TC": 0.6524730102937484,
+    "dice_ET": 0.6825610187477892
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.004334734125277125,
+    "mean_abs_prob_diff": 1.576315662532579e-05,
+    "dice_WT": 0.9044889433880345,
+    "dice_TC": 0.6522709602989492,
+    "dice_ET": 0.682209975978522
+   }
+  },
+  {
+   "case_id": "BRATS_167",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0034505375424187983,
+    "mean_abs_prob_diff": 4.986790827388177e-06,
+    "dice_WT": 0.7115764656935825,
+    "dice_TC": 0.9440890368942249,
+    "dice_ET": 0.9322856482551422
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.000941055693386945,
+    "mean_abs_prob_diff": 1.5877201349212555e-06,
+    "dice_WT": 0.7119385117199022,
+    "dice_TC": 0.9443470639789658,
+    "dice_ET": 0.9323395158028543
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.006615906692902159,
+    "mean_abs_prob_diff": 9.820063496590592e-06,
+    "dice_WT": 0.7113343146592779,
+    "dice_TC": 0.9444395758478661,
+    "dice_ET": 0.9322934719815136
+   }
+  },
+  {
+   "case_id": "BRATS_182",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0010484758268073265,
+    "mean_abs_prob_diff": 6.723912065353943e-06,
+    "dice_WT": 0.9440560375365942,
+    "dice_TC": 0.917326760974928,
+    "dice_ET": 0.8938951498836519
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005630703514335641,
+    "mean_abs_prob_diff": 3.039306420760113e-06,
+    "dice_WT": 0.9441363750313362,
+    "dice_TC": 0.9173962211407733,
+    "dice_ET": 0.8940097422968548
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0016115461782408905,
+    "mean_abs_prob_diff": 1.1131066457892302e-05,
+    "dice_WT": 0.9440354494507808,
+    "dice_TC": 0.9172440509834057,
+    "dice_ET": 0.8937548469504129
+   }
+  },
+  {
+   "case_id": "BRATS_187",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.005074560427331404,
+    "mean_abs_prob_diff": 1.010792220768053e-05,
+    "dice_WT": 0.7922198791277405,
+    "dice_TC": 0.4085999899532828,
+    "dice_ET": 0.0
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.001135099042955709,
+    "mean_abs_prob_diff": 2.2196643385541392e-06,
+    "dice_WT": 0.7923130463505845,
+    "dice_TC": 0.40836482741244645,
+    "dice_ET": 0.0
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.012486089472512799,
+    "mean_abs_prob_diff": 2.3523594791186042e-05,
+    "dice_WT": 0.7916338640502908,
+    "dice_TC": 0.40743516714135813,
+    "dice_ET": 0.0
+   }
+  },
+  {
+   "case_id": "BRATS_190",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015358718222811998,
+    "mean_abs_prob_diff": 3.886616013915045e-06,
+    "dice_WT": 0.9387082217743149,
+    "dice_TC": 0.9179780352038514,
+    "dice_ET": 0.8888888888888888
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0010321058645729661,
+    "mean_abs_prob_diff": 1.8822522633854533e-06,
+    "dice_WT": 0.9387298263349821,
+    "dice_TC": 0.9180362410450906,
+    "dice_ET": 0.8888276138670945
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0025802646614324154,
+    "mean_abs_prob_diff": 7.15711030352395e-06,
+    "dice_WT": 0.9386827067669173,
+    "dice_TC": 0.9179223435291287,
+    "dice_ET": 0.8890781136517318
+   }
+  },
+  {
+   "case_id": "BRATS_203",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015442107538836901,
+    "mean_abs_prob_diff": 7.591419489472173e-06,
+    "dice_WT": 0.9150268615692154,
+    "dice_TC": 0.832041959709143,
+    "dice_ET": 0.7748645720476707
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005790790327063837,
+    "mean_abs_prob_diff": 2.944217612821376e-06,
+    "dice_WT": 0.9152104116052526,
+    "dice_TC": 0.8317894485747227,
+    "dice_ET": 0.7748089534442577
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.002926279378609593,
+    "mean_abs_prob_diff": 1.3773663340543862e-05,
+    "dice_WT": 0.9148286896121127,
+    "dice_TC": 0.8322046352749588,
+    "dice_ET": 0.7747347910803204
+   }
+  },
+  {
+   "case_id": "BRATS_205",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0011213412863000467,
+    "mean_abs_prob_diff": 6.472522727563046e-06,
+    "dice_WT": 0.9518063591266772,
+    "dice_TC": 0.9313581078237448,
+    "dice_ET": 0.9225236229155004
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005741807791295419,
+    "mean_abs_prob_diff": 3.0385563150048256e-06,
+    "dice_WT": 0.9518684583327602,
+    "dice_TC": 0.9313745093293203,
+    "dice_ET": 0.9224740449209473
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0017495626093476631,
+    "mean_abs_prob_diff": 1.0954896424664184e-05,
+    "dice_WT": 0.9517474656849096,
+    "dice_TC": 0.9314526732090078,
+    "dice_ET": 0.9225080985736335
+   }
+  },
+  {
+   "case_id": "BRATS_206",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001345808509527119,
+    "mean_abs_prob_diff": 1.139891810453264e-05,
+    "dice_WT": 0.9347566139719491,
+    "dice_TC": 0.9237389911929543,
+    "dice_ET": 0.9189017556966754
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006026008251613966,
+    "mean_abs_prob_diff": 4.5443721319315955e-06,
+    "dice_WT": 0.9346978576399726,
+    "dice_TC": 0.9236900339444672,
+    "dice_ET": 0.9189027580536662
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0023501432181294466,
+    "mean_abs_prob_diff": 2.1016481696278788e-05,
+    "dice_WT": 0.9348081327086942,
+    "dice_TC": 0.923698635617973,
+    "dice_ET": 0.9186878022367856
+   }
+  },
+  {
+   "case_id": "BRATS_220",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0017249137543122843,
+    "mean_abs_prob_diff": 6.136139290902065e-06,
+    "dice_WT": 0.8853438841653338,
+    "dice_TC": 0.4516430462544775,
+    "dice_ET": 0.8625134264232008
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008035312520088281,
+    "mean_abs_prob_diff": 2.518248493288411e-06,
+    "dice_WT": 0.8852165675490764,
+    "dice_TC": 0.4518376046161044,
+    "dice_ET": 0.8630824372759857
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0034391137585977846,
+    "mean_abs_prob_diff": 1.2416162462614011e-05,
+    "dice_WT": 0.8853262384124764,
+    "dice_TC": 0.45125174933913853,
+    "dice_ET": 0.862555853440572
+   }
+  },
+  {
+   "case_id": "BRATS_233",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0027583106879431173,
+    "mean_abs_prob_diff": 5.952885203441838e-06,
+    "dice_WT": 0.8956526069418853,
+    "dice_TC": 0.6896826028160051,
+    "dice_ET": 0.629553264604811
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009807326890464419,
+    "mean_abs_prob_diff": 2.246330495836446e-06,
+    "dice_WT": 0.8957619009648353,
+    "dice_TC": 0.6896496815286625,
+    "dice_ET": 0.629553264604811
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.004985391169319412,
+    "mean_abs_prob_diff": 1.1538012586242985e-05,
+    "dice_WT": 0.8952536498894577,
+    "dice_TC": 0.6895565092989986,
+    "dice_ET": 0.6286890871654084
+   }
+  },
+  {
+   "case_id": "BRATS_235",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0013783021823117886,
+    "mean_abs_prob_diff": 5.26358644492575e-06,
+    "dice_WT": 0.9342218356167221,
+    "dice_TC": 0.9001182532308472,
+    "dice_ET": 0.9185825461890335
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006369426751592356,
+    "mean_abs_prob_diff": 2.5279628061980475e-06,
+    "dice_WT": 0.934186197073676,
+    "dice_TC": 0.9002207458887398,
+    "dice_ET": 0.9185689038064545
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0025164456510389475,
+    "mean_abs_prob_diff": 8.770502063271124e-06,
+    "dice_WT": 0.934258957275311,
+    "dice_TC": 0.900096051339969,
+    "dice_ET": 0.91843492464177
+   }
+  },
+  {
+   "case_id": "BRATS_237",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001706011379011858,
+    "mean_abs_prob_diff": 7.751100383757148e-06,
+    "dice_WT": 0.9497980667372882,
+    "dice_TC": 0.8735406558441045,
+    "dice_ET": 0.8778961363231026
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006387037675118286,
+    "mean_abs_prob_diff": 2.5280419322371017e-06,
+    "dice_WT": 0.9497083673123016,
+    "dice_TC": 0.8736491247515973,
+    "dice_ET": 0.8778731204074681
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0025380070761654243,
+    "mean_abs_prob_diff": 1.33868370539858e-05,
+    "dice_WT": 0.9498682267079845,
+    "dice_TC": 0.8733401915011474,
+    "dice_ET": 0.8780108276331572
+   }
+  },
+  {
+   "case_id": "BRATS_256",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0023685169440058303,
+    "mean_abs_prob_diff": 1.0649871001078282e-05,
+    "dice_WT": 0.9458013842859555,
+    "dice_TC": 0.9295479919614661,
+    "dice_ET": 0.8580040605965954
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008415609654526209,
+    "mean_abs_prob_diff": 3.1939139262249228e-06,
+    "dice_WT": 0.9462269056581971,
+    "dice_TC": 0.9298525563285888,
+    "dice_ET": 0.8579194001874414
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0044941090732418315,
+    "mean_abs_prob_diff": 1.9799030269496143e-05,
+    "dice_WT": 0.945462135241115,
+    "dice_TC": 0.9291717145954218,
+    "dice_ET": 0.8581331085195073
+   }
+  },
+  {
+   "case_id": "BRATS_261",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001113304945643124,
+    "mean_abs_prob_diff": 1.050999344442971e-05,
+    "dice_WT": 0.9642500148394373,
+    "dice_TC": 0.8115353194270465,
+    "dice_ET": 0.923699857408055
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0004329519233056593,
+    "mean_abs_prob_diff": 4.069583155796863e-06,
+    "dice_WT": 0.9643126013779083,
+    "dice_TC": 0.8117532322478357,
+    "dice_ET": 0.9237518503566142
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0019126008040535717,
+    "mean_abs_prob_diff": 1.7829519492806867e-05,
+    "dice_WT": 0.9642313672890429,
+    "dice_TC": 0.811299902549501,
+    "dice_ET": 0.923703853136978
+   }
+  },
+  {
+   "case_id": "BRATS_274",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0017418725129514229,
+    "mean_abs_prob_diff": 5.872893325431505e-06,
+    "dice_WT": 0.9244063802093362,
+    "dice_TC": 0.9693935511142227,
+    "dice_ET": 0.9554072584331291
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008108716870635933,
+    "mean_abs_prob_diff": 1.9404938029765617e-06,
+    "dice_WT": 0.9246738435219506,
+    "dice_TC": 0.9693502787539303,
+    "dice_ET": 0.9553816333247998
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.003168406036489226,
+    "mean_abs_prob_diff": 1.0729299901868217e-05,
+    "dice_WT": 0.9241668206739359,
+    "dice_TC": 0.9693975935440413,
+    "dice_ET": 0.9553804814740344
+   }
+  },
+  {
+   "case_id": "BRATS_276",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.004968935114531423,
+    "mean_abs_prob_diff": 1.7842825400293805e-05,
+    "dice_WT": 0.9356370493493757,
+    "dice_TC": 0.7123618434888267,
+    "dice_ET": 0.16072846135886062
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0030811737391417556,
+    "mean_abs_prob_diff": 4.508492111199303e-06,
+    "dice_WT": 0.9355326341461655,
+    "dice_TC": 0.7118485408719665,
+    "dice_ET": 0.1605491734379378
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.007551045501558669,
+    "mean_abs_prob_diff": 3.418451524339616e-05,
+    "dice_WT": 0.935463995532095,
+    "dice_TC": 0.7125329681871582,
+    "dice_ET": 0.1608927070688206
+   }
+  },
+  {
+   "case_id": "BRATS_286",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015401581989656222,
+    "mean_abs_prob_diff": 8.93991000339156e-06,
+    "dice_WT": 0.928350071829912,
+    "dice_TC": 0.937612457329275,
+    "dice_ET": 0.7320686292957458
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008112767467802454,
+    "mean_abs_prob_diff": 3.6475555589277064e-06,
+    "dice_WT": 0.9284505530115316,
+    "dice_TC": 0.9375478250632763,
+    "dice_ET": 0.7317962099499508
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0023704492444985297,
+    "mean_abs_prob_diff": 1.5916095435386524e-05,
+    "dice_WT": 0.9283202083421942,
+    "dice_TC": 0.9376642047341407,
+    "dice_ET": 0.7325159878253138
+   }
+  },
+  {
+   "case_id": "BRATS_291",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.003177660086663457,
+    "mean_abs_prob_diff": 1.298962342843879e-05,
+    "dice_WT": 0.8975406037010475,
+    "dice_TC": 0.8774732415343954,
+    "dice_ET": 0.8047540701814699
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0007510832932113626,
+    "mean_abs_prob_diff": 3.0926655654184287e-06,
+    "dice_WT": 0.8981962224707796,
+    "dice_TC": 0.8775698066891685,
+    "dice_ET": 0.8045203291978872
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.007173808377467501,
+    "mean_abs_prob_diff": 2.722606950555928e-05,
+    "dice_WT": 0.896515110927112,
+    "dice_TC": 0.8772324034084277,
+    "dice_ET": 0.8052917065508185
+   }
+  },
+  {
+   "case_id": "BRATS_299",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.010710743801652893,
+    "mean_abs_prob_diff": 6.3171978581522126e-06,
+    "dice_WT": 0.6856543488784896,
+    "dice_TC": 0.7828626256726878,
+    "dice_ET": 0.6617498806176049
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.003371900826446281,
+    "mean_abs_prob_diff": 1.201129748551466e-06,
+    "dice_WT": 0.6853890147836409,
+    "dice_TC": 0.7826594901322652,
+    "dice_ET": 0.6608963466440102
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.023867768595041323,
+    "mean_abs_prob_diff": 1.5659663404221646e-05,
+    "dice_WT": 0.6858504202580438,
+    "dice_TC": 0.7831672019018225,
+    "dice_ET": 0.6622123236822569
+   }
+  },
+  {
+   "case_id": "BRATS_300",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.000760972552764494,
+    "mean_abs_prob_diff": 5.208058610151056e-06,
+    "dice_WT": 0.9315312084944769,
+    "dice_TC": 0.8266358463726885,
+    "dice_ET": 0.8080663836356619
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0002984206089272525,
+    "mean_abs_prob_diff": 2.4747985207795864e-06,
+    "dice_WT": 0.9314924122384903,
+    "dice_TC": 0.826653328887407,
+    "dice_ET": 0.8079743708507025
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0013727348010653616,
+    "mean_abs_prob_diff": 8.880462701199576e-06,
+    "dice_WT": 0.9315518547109548,
+    "dice_TC": 0.8265854850895515,
+    "dice_ET": 0.8080336471677728
+   }
+  },
+  {
+   "case_id": "BRATS_312",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.002518311250102872,
+    "mean_abs_prob_diff": 5.5146447266452014e-06,
+    "dice_WT": 0.7607053847896684,
+    "dice_TC": 0.546477288707636,
+    "dice_ET": 0.631172525909368
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0007735988807505555,
+    "mean_abs_prob_diff": 1.679219849393121e-06,
+    "dice_WT": 0.7612786216277488,
+    "dice_TC": 0.5480959097320169,
+    "dice_ET": 0.6321792260692465
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.003917373055715579,
+    "mean_abs_prob_diff": 9.414352462044917e-06,
+    "dice_WT": 0.7603023468684829,
+    "dice_TC": 0.5455566474799944,
+    "dice_ET": 0.6314291522667209
+   }
+  },
+  {
+   "case_id": "BRATS_326",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0026100923571141747,
+    "mean_abs_prob_diff": 3.883844783558743e-06,
+    "dice_WT": 0.8750598202733122,
+    "dice_TC": 0.8414376321353065,
+    "dice_ET": 0.7343526039178213
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008365680631776201,
+    "mean_abs_prob_diff": 1.4786683095735498e-06,
+    "dice_WT": 0.8752372000638445,
+    "dice_TC": 0.8406577555534186,
+    "dice_ET": 0.73383530536632
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.004818632043903092,
+    "mean_abs_prob_diff": 6.9632478698622435e-06,
+    "dice_WT": 0.8746390802968841,
+    "dice_TC": 0.8419131771033423,
+    "dice_ET": 0.7349570200573066
+   }
+  },
+  {
+   "case_id": "BRATS_330",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001821103374397429,
+    "mean_abs_prob_diff": 2.838550926753669e-06,
+    "dice_WT": 0.84289723532573,
+    "dice_TC": 0.8765137301722667,
+    "dice_ET": 0.8344792201128785
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005891805034815211,
+    "mean_abs_prob_diff": 1.0714472864492564e-06,
+    "dice_WT": 0.8426708055994986,
+    "dice_TC": 0.8763642564802183,
+    "dice_ET": 0.8345471330392861
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.005356186395286556,
+    "mean_abs_prob_diff": 6.242092240427155e-06,
+    "dice_WT": 0.8431302270011948,
+    "dice_TC": 0.876663254861822,
+    "dice_ET": 0.8344112514115594
+   }
+  },
+  {
+   "case_id": "BRATS_332",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0014774417451660882,
+    "mean_abs_prob_diff": 5.62354171051993e-06,
+    "dice_WT": 0.898146725418957,
+    "dice_TC": 0.823021704486158,
+    "dice_ET": 0.7245720989671716
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006544372830937035,
+    "mean_abs_prob_diff": 2.3695695290371077e-06,
+    "dice_WT": 0.8983039923850695,
+    "dice_TC": 0.8230514213162164,
+    "dice_ET": 0.7245180217937971
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0029449677739216656,
+    "mean_abs_prob_diff": 1.1727766832336783e-05,
+    "dice_WT": 0.8979583748247453,
+    "dice_TC": 0.8230582661176603,
+    "dice_ET": 0.724519291190147
+   }
+  },
+  {
+   "case_id": "BRATS_336",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001591498947162235,
+    "mean_abs_prob_diff": 5.2957216212234925e-06,
+    "dice_WT": 0.9369624235658285,
+    "dice_TC": 0.906384971639694,
+    "dice_ET": 0.8371849001923701
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008569609715488957,
+    "mean_abs_prob_diff": 1.9262156456534285e-06,
+    "dice_WT": 0.9370114709166583,
+    "dice_TC": 0.9061259549435818,
+    "dice_ET": 0.8368163183681632
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0030238479996082465,
+    "mean_abs_prob_diff": 1.0791315617098007e-05,
+    "dice_WT": 0.9368528511010646,
+    "dice_TC": 0.9066628523873921,
+    "dice_ET": 0.8373161535196144
+   }
+  },
+  {
+   "case_id": "BRATS_339",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008189455834746416,
+    "mean_abs_prob_diff": 4.0921358959167264e-06,
+    "dice_WT": 0.9326117127379632,
+    "dice_TC": 0.9430721132373656,
+    "dice_ET": 0.8771942343370914
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003275782333898566,
+    "mean_abs_prob_diff": 1.9316539692226797e-06,
+    "dice_WT": 0.9326414559276415,
+    "dice_TC": 0.9431219772006838,
+    "dice_ET": 0.8771470714183756
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.001493371358100817,
+    "mean_abs_prob_diff": 6.837579348939471e-06,
+    "dice_WT": 0.9325905846658874,
+    "dice_TC": 0.9430980883843155,
+    "dice_ET": 0.877283105022831
+   }
+  },
+  {
+   "case_id": "BRATS_344",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0029744672638307053,
+    "mean_abs_prob_diff": 7.911917236924637e-06,
+    "dice_WT": 0.9217184720531786,
+    "dice_TC": 0.8491815896566689,
+    "dice_ET": 0.8120703165427207
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0013850572755242216,
+    "mean_abs_prob_diff": 2.7207877337787068e-06,
+    "dice_WT": 0.922106816239066,
+    "dice_TC": 0.8489003563091289,
+    "dice_ET": 0.8120331888837945
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0047568770364315475,
+    "mean_abs_prob_diff": 1.555151175125502e-05,
+    "dice_WT": 0.921404300861459,
+    "dice_TC": 0.8495440480673204,
+    "dice_ET": 0.8120843063643619
+   }
+  },
+  {
+   "case_id": "BRATS_350",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0028129395218002813,
+    "mean_abs_prob_diff": 5.540598067454994e-06,
+    "dice_WT": 0.8587920135676842,
+    "dice_TC": 0.8972470191647419,
+    "dice_ET": 0.809221156953571
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008687019111442045,
+    "mean_abs_prob_diff": 1.6525489172636298e-06,
+    "dice_WT": 0.8583494836712852,
+    "dice_TC": 0.8968930523028884,
+    "dice_ET": 0.8086491613849006
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.005563828907090262,
+    "mean_abs_prob_diff": 1.0686626410461031e-05,
+    "dice_WT": 0.8593743980892946,
+    "dice_TC": 0.8977242594874515,
+    "dice_ET": 0.8097913840986889
+   }
+  },
+  {
+   "case_id": "BRATS_351",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009361852104764632,
+    "mean_abs_prob_diff": 3.969344106735662e-06,
+    "dice_WT": 0.9382017223281656,
+    "dice_TC": 0.845223289994347,
+    "dice_ET": 0.8596026490066225
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003744740841905853,
+    "mean_abs_prob_diff": 1.5204747114694328e-06,
+    "dice_WT": 0.9382352294465578,
+    "dice_TC": 0.8456866960884162,
+    "dice_ET": 0.8593197879858657
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0016631054915523052,
+    "mean_abs_prob_diff": 7.055628884700127e-06,
+    "dice_WT": 0.9381991604580119,
+    "dice_TC": 0.8448009641095168,
+    "dice_ET": 0.8594913664699068
+   }
+  },
+  {
+   "case_id": "BRATS_353",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.004970095189958723,
+    "mean_abs_prob_diff": 5.37658797838958e-06,
+    "dice_WT": 0.715245914835386,
+    "dice_TC": 0.7112750263435195,
+    "dice_ET": 0.713256032591664
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0011793446213461377,
+    "mean_abs_prob_diff": 1.3584123053078656e-06,
+    "dice_WT": 0.7156092648539778,
+    "dice_TC": 0.7115249472944484,
+    "dice_ET": 0.713256032591664
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.009771712576867998,
+    "mean_abs_prob_diff": 1.0863339412026107e-05,
+    "dice_WT": 0.7158068145290903,
+    "dice_TC": 0.7107757107757108,
+    "dice_ET": 0.7128092702787348
+   }
+  },
+  {
+   "case_id": "BRATS_361",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.00088225979157555,
+    "mean_abs_prob_diff": 4.8586457523924764e-06,
+    "dice_WT": 0.9429056737130502,
+    "dice_TC": 0.9080466945502216,
+    "dice_ET": 0.8940163325909428
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003921154629224667,
+    "mean_abs_prob_diff": 2.1230341644695727e-06,
+    "dice_WT": 0.942925663118128,
+    "dice_TC": 0.9082053203446984,
+    "dice_ET": 0.8940075740699488
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015232177598141976,
+    "mean_abs_prob_diff": 8.779747076914646e-06,
+    "dice_WT": 0.9428906864439944,
+    "dice_TC": 0.9079769916475103,
+    "dice_ET": 0.8939524389157736
+   }
+  },
+  {
+   "case_id": "BRATS_363",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.004148913452445113,
+    "mean_abs_prob_diff": 1.423326011718018e-05,
+    "dice_WT": 0.7291723055269853,
+    "dice_TC": 0.9250947506640007,
+    "dice_ET": 0.7969161580469001
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008541880637386998,
+    "mean_abs_prob_diff": 3.24485745295533e-06,
+    "dice_WT": 0.7281721762019044,
+    "dice_TC": 0.9250839614896634,
+    "dice_ET": 0.7969528462601652
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.00913167715758753,
+    "mean_abs_prob_diff": 3.204728272976354e-05,
+    "dice_WT": 0.7308584597212197,
+    "dice_TC": 0.9253143598693337,
+    "dice_ET": 0.7972521828454032
+   }
+  },
+  {
+   "case_id": "BRATS_373",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.00477245611044827,
+    "mean_abs_prob_diff": 2.0666898308263626e-06,
+    "dice_WT": 0.7611815627610297,
+    "dice_TC": 0.7888943650402497,
+    "dice_ET": 0.795526240321193
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015340037497869438,
+    "mean_abs_prob_diff": 7.369851573457709e-07,
+    "dice_WT": 0.7622234050642537,
+    "dice_TC": 0.7882971729125575,
+    "dice_ET": 0.795526240321193
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.01329469916482018,
+    "mean_abs_prob_diff": 4.003105004812824e-06,
+    "dice_WT": 0.7587722622205381,
+    "dice_TC": 0.7894909688013136,
+    "dice_ET": 0.795754446356856
+   }
+  },
+  {
+   "case_id": "BRATS_396",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0010643275926928407,
+    "mean_abs_prob_diff": 4.849191100220196e-06,
+    "dice_WT": 0.9663538525409114,
+    "dice_TC": 0.9185342838094261,
+    "dice_ET": 0.911444038776281
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00048628760700621164,
+    "mean_abs_prob_diff": 1.9697706648003077e-06,
+    "dice_WT": 0.9662939807420253,
+    "dice_TC": 0.9187282777371655,
+    "dice_ET": 0.9114402297113495
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0018166970978722623,
+    "mean_abs_prob_diff": 9.02882129594218e-06,
+    "dice_WT": 0.9664229314819799,
+    "dice_TC": 0.9182248080890928,
+    "dice_ET": 0.9114892760044305
+   }
+  },
+  {
+   "case_id": "BRATS_398",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0012330197072979354,
+    "mean_abs_prob_diff": 7.247122539411066e-06,
+    "dice_WT": 0.9127580971822351,
+    "dice_TC": 0.5979211803746264,
+    "dice_ET": 0.6522741563613498
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00046238239023672575,
+    "mean_abs_prob_diff": 2.8360097985569155e-06,
+    "dice_WT": 0.9125196236119003,
+    "dice_TC": 0.597916638074194,
+    "dice_ET": 0.6527272727272727
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0024099930642641466,
+    "mean_abs_prob_diff": 1.4692901459056884e-05,
+    "dice_WT": 0.9130132041264901,
+    "dice_TC": 0.5985043554484194,
+    "dice_ET": 0.6521405126056289
+   }
+  },
+  {
+   "case_id": "BRATS_401",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001015388386057667,
+    "mean_abs_prob_diff": 2.9392481337708887e-06,
+    "dice_WT": 0.8773089788991456,
+    "dice_TC": 0.4675430968335976,
+    "dice_ET": 0.8702432938240798
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00047268080040615537,
+    "mean_abs_prob_diff": 1.3983695907882066e-06,
+    "dice_WT": 0.8775414082738049,
+    "dice_TC": 0.4677584442169908,
+    "dice_ET": 0.8700447404016232
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.001978256683181317,
+    "mean_abs_prob_diff": 5.020954176870873e-06,
+    "dice_WT": 0.877026112707269,
+    "dice_TC": 0.46732794764290825,
+    "dice_ET": 0.8702432938240798
+   }
+  },
+  {
+   "case_id": "BRATS_406",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0019965640525607094,
+    "mean_abs_prob_diff": 2.3481386506318813e-06,
+    "dice_WT": 0.8516440501043842,
+    "dice_TC": 0.6944403261675315,
+    "dice_ET": 0.5152590489709014
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009750661652040675,
+    "mean_abs_prob_diff": 1.1398552715036203e-06,
+    "dice_WT": 0.8518486298390605,
+    "dice_TC": 0.6937110649658855,
+    "dice_ET": 0.5154053670310947
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.003064493662069926,
+    "mean_abs_prob_diff": 3.831580215774011e-06,
+    "dice_WT": 0.851482133924882,
+    "dice_TC": 0.6945309026233881,
+    "dice_ET": 0.5148290052504612
+   }
+  },
+  {
+   "case_id": "BRATS_419",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005526915123736195,
+    "mean_abs_prob_diff": 3.1855433917371556e-06,
+    "dice_WT": 0.9475202651439524,
+    "dice_TC": 0.8726624268152193,
+    "dice_ET": 0.9297010549827494
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00033352074022546,
+    "mean_abs_prob_diff": 1.893670741992537e-06,
+    "dice_WT": 0.9476006728998088,
+    "dice_TC": 0.8728908531291927,
+    "dice_ET": 0.9296982509323707
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008290372685604292,
+    "mean_abs_prob_diff": 5.172122655494604e-06,
+    "dice_WT": 0.9475617852454188,
+    "dice_TC": 0.8724478525671369,
+    "dice_ET": 0.9296825143586471
+   }
+  },
+  {
+   "case_id": "BRATS_424",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0016384440183289672,
+    "mean_abs_prob_diff": 6.353100161504699e-06,
+    "dice_WT": 0.8866301661732987,
+    "dice_TC": 0.8769294377067255,
+    "dice_ET": 0.8434469985837237
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009182488454371134,
+    "mean_abs_prob_diff": 2.8016625037707854e-06,
+    "dice_WT": 0.8866431416392985,
+    "dice_TC": 0.8768737723560426,
+    "dice_ET": 0.8433669299918278
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0029257928898731556,
+    "mean_abs_prob_diff": 1.2661900655075442e-05,
+    "dice_WT": 0.8868047221070547,
+    "dice_TC": 0.8769119470855725,
+    "dice_ET": 0.8434351685454446
+   }
+  },
+  {
+   "case_id": "BRATS_426",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001090768576082331,
+    "mean_abs_prob_diff": 9.019442586577497e-06,
+    "dice_WT": 0.9195601227784543,
+    "dice_TC": 0.8919766666193565,
+    "dice_ET": 0.9065923355814588
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.00040598112921449986,
+    "mean_abs_prob_diff": 3.4403060453769285e-06,
+    "dice_WT": 0.9197905704062302,
+    "dice_TC": 0.8921746784406145,
+    "dice_ET": 0.9067157995301183
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0018391434287307465,
+    "mean_abs_prob_diff": 1.505787622591015e-05,
+    "dice_WT": 0.9194158748859336,
+    "dice_TC": 0.8916666075494988,
+    "dice_ET": 0.906415653258497
+   }
+  },
+  {
+   "case_id": "BRATS_427",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0022485384500074953,
+    "mean_abs_prob_diff": 1.5224920389300678e-05,
+    "dice_WT": 0.9168068449695876,
+    "dice_TC": 0.6933286869535806,
+    "dice_ET": 0.5676686238424912
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006053757365404794,
+    "mean_abs_prob_diff": 4.643465217668563e-06,
+    "dice_WT": 0.916729282797747,
+    "dice_TC": 0.6929571685047448,
+    "dice_ET": 0.5670607836546191
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.004456718517578958,
+    "mean_abs_prob_diff": 2.8807698981836438e-05,
+    "dice_WT": 0.9170186031901155,
+    "dice_TC": 0.6936355817668018,
+    "dice_ET": 0.5683390246038
+   }
+  },
+  {
+   "case_id": "BRATS_432",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008427419595842473,
+    "mean_abs_prob_diff": 5.642162250296678e-06,
+    "dice_WT": 0.9619100033751015,
+    "dice_TC": 0.9114521977485217,
+    "dice_ET": 0.8967516480025415
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003884980664750076,
+    "mean_abs_prob_diff": 3.005841108461027e-06,
+    "dice_WT": 0.9618867488490613,
+    "dice_TC": 0.911561185314605,
+    "dice_ET": 0.8965604893160696
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0015241077992481067,
+    "mean_abs_prob_diff": 9.943501936504617e-06,
+    "dice_WT": 0.9619895221096865,
+    "dice_TC": 0.9114316736466573,
+    "dice_ET": 0.8968250186623465
+   }
+  },
+  {
+   "case_id": "BRATS_439",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.002758042451789418,
+    "mean_abs_prob_diff": 8.668564987601712e-06,
+    "dice_WT": 0.9218438192144909,
+    "dice_TC": 0.649464054703382,
+    "dice_ET": 0.610363852727994
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0013017960372446052,
+    "mean_abs_prob_diff": 3.1811623557587154e-06,
+    "dice_WT": 0.9218106544567214,
+    "dice_TC": 0.6496508993387895,
+    "dice_ET": 0.610365237476541
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0045893826397775915,
+    "mean_abs_prob_diff": 1.611135849088896e-05,
+    "dice_WT": 0.9219408704423478,
+    "dice_TC": 0.6497944857525516,
+    "dice_ET": 0.610654555940023
+   }
+  },
+  {
+   "case_id": "BRATS_452",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001285423535152763,
+    "mean_abs_prob_diff": 4.851337962463731e-06,
+    "dice_WT": 0.7796378707718166,
+    "dice_TC": 0.9560082720992652,
+    "dice_ET": 0.9287726171571639
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006546138373463145,
+    "mean_abs_prob_diff": 2.3212555788632017e-06,
+    "dice_WT": 0.7794652835487291,
+    "dice_TC": 0.9560304161092726,
+    "dice_ET": 0.9287693145857724
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0022018829074376034,
+    "mean_abs_prob_diff": 9.108572157856543e-06,
+    "dice_WT": 0.7795269950865934,
+    "dice_TC": 0.9559777204853626,
+    "dice_ET": 0.9287394685301719
+   }
+  },
+  {
+   "case_id": "BRATS_455",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009631983187811163,
+    "mean_abs_prob_diff": 6.896628747199429e-06,
+    "dice_WT": 0.9498858362494726,
+    "dice_TC": 0.6128321092480379,
+    "dice_ET": 0.8523256753481107
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005253809011533362,
+    "mean_abs_prob_diff": 2.970065679619438e-06,
+    "dice_WT": 0.9499432160211497,
+    "dice_TC": 0.613040245024515,
+    "dice_ET": 0.8525014143699992
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0018575967576492957,
+    "mean_abs_prob_diff": 1.2970994248462375e-05,
+    "dice_WT": 0.9498872564071548,
+    "dice_TC": 0.6126482213438735,
+    "dice_ET": 0.8521968554813698
+   }
+  },
+  {
+   "case_id": "BRATS_459",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0043871429850479,
+    "mean_abs_prob_diff": 2.725818148974213e-06,
+    "dice_WT": 0.7720853178711948,
+    "dice_TC": 0.5026281208935611,
+    "dice_ET": 0.4382544103992572
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0008058017727639,
+    "mean_abs_prob_diff": 8.971945248958946e-07,
+    "dice_WT": 0.7718076285240464,
+    "dice_TC": 0.5023041474654378,
+    "dice_ET": 0.4344988344988345
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.009759154803473901,
+    "mean_abs_prob_diff": 6.424590537790209e-06,
+    "dice_WT": 0.7723476391300752,
+    "dice_TC": 0.5052356020942408,
+    "dice_ET": 0.43909217230199166
+   }
+  },
+  {
+   "case_id": "BRATS_463",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0009585889570552147,
+    "mean_abs_prob_diff": 4.367523160908604e-06,
+    "dice_WT": 0.9600109597842056,
+    "dice_TC": 0.9211285442904383,
+    "dice_ET": 0.931501842658301
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005080521472392638,
+    "mean_abs_prob_diff": 2.026420361289638e-06,
+    "dice_WT": 0.9599905504370423,
+    "dice_TC": 0.9211785680773201,
+    "dice_ET": 0.9313002680965148
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.001629601226993865,
+    "mean_abs_prob_diff": 6.934814791748067e-06,
+    "dice_WT": 0.9600113362618676,
+    "dice_TC": 0.9212229203788802,
+    "dice_ET": 0.9315548246615809
+   }
+  },
+  {
+   "case_id": "BRATS_467",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.001909842486550177,
+    "mean_abs_prob_diff": 1.1582220395212062e-05,
+    "dice_WT": 0.9397461547079818,
+    "dice_TC": 0.9204313060563267,
+    "dice_ET": 0.7923058193328464
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005114493438558101,
+    "mean_abs_prob_diff": 3.421825795157929e-06,
+    "dice_WT": 0.9401089626765999,
+    "dice_TC": 0.9204729579713636,
+    "dice_ET": 0.7920300092561017
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0036902041265545796,
+    "mean_abs_prob_diff": 2.238786873931531e-05,
+    "dice_WT": 0.939333348262988,
+    "dice_TC": 0.9204532577903682,
+    "dice_ET": 0.7923260456736622
+   }
+  },
+  {
+   "case_id": "BRATS_472",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005958932013450161,
+    "mean_abs_prob_diff": 4.820251888304483e-06,
+    "dice_WT": 0.9459828299345903,
+    "dice_TC": 0.9209384608904427,
+    "dice_ET": 0.9404500370481106
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0003891547437355207,
+    "mean_abs_prob_diff": 2.412573621768388e-06,
+    "dice_WT": 0.9458966272948914,
+    "dice_TC": 0.9210190948634501,
+    "dice_ET": 0.9403840902885228
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0011613836883356946,
+    "mean_abs_prob_diff": 7.986691343830898e-06,
+    "dice_WT": 0.9459968017698477,
+    "dice_TC": 0.9208675510633818,
+    "dice_ET": 0.9404746432377635
+   }
+  },
+  {
+   "case_id": "BRATS_477",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0018955021902009137,
+    "mean_abs_prob_diff": 1.3389330888458062e-05,
+    "dice_WT": 0.8173196712346308,
+    "dice_TC": 0.9391277958180329,
+    "dice_ET": 0.9314090531433671
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0005563911901584772,
+    "mean_abs_prob_diff": 3.768479928112356e-06,
+    "dice_WT": 0.8175902546828875,
+    "dice_TC": 0.9394833679454949,
+    "dice_ET": 0.9314006093620164
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.0036118275564524876,
+    "mean_abs_prob_diff": 2.633787335071247e-05,
+    "dice_WT": 0.8171038984239393,
+    "dice_TC": 0.9387475276958732,
+    "dice_ET": 0.9313949463482174
+   }
+  },
+  {
+   "case_id": "BRATS_479",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0018018018018018018,
+    "mean_abs_prob_diff": 5.866598712600535e-06,
+    "dice_WT": 0.8971864918943199,
+    "dice_TC": 0.9474934856278775,
+    "dice_ET": 0.915763353793914
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0006456456456456456,
+    "mean_abs_prob_diff": 1.971090114238905e-06,
+    "dice_WT": 0.8976383100433113,
+    "dice_TC": 0.9474181700334882,
+    "dice_ET": 0.9157336915957606
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.003243243243243243,
+    "mean_abs_prob_diff": 1.1031575013475958e-05,
+    "dice_WT": 0.8970506581311036,
+    "dice_TC": 0.9474678760393046,
+    "dice_ET": 0.9157044526105691
+   }
+  },
+  {
+   "case_id": "BRATS_484",
+   "zero_tokens": {
+    "voxels_changed_frac_of_WT": 0.0021227808429042047,
+    "mean_abs_prob_diff": 7.4182480602758005e-06,
+    "dice_WT": 0.9451228483154333,
+    "dice_TC": 0.9412171059732746,
+    "dice_ET": 0.890711454695287
+   },
+   "shuffled_tokens": {
+    "voxels_changed_frac_of_WT": 0.0010714035386356127,
+    "mean_abs_prob_diff": 2.726250613704906e-06,
+    "dice_WT": 0.9449556650746359,
+    "dice_TC": 0.9411243913235945,
+    "dice_ET": 0.8904937593217678
+   },
+   "random_tokens": {
+    "voxels_changed_frac_of_WT": 0.003885089467202035,
+    "mean_abs_prob_diff": 1.5764164345455356e-05,
+    "dice_WT": 0.9454357382984225,
+    "dice_TC": 0.9415876508850847,
+    "dice_ET": 0.8909030270927746
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[E4_swinunet_tsa_text] params=8.94M device=cuda steps/epoch=188 val_cases=25
+Traceback (most recent call last):
+  File "E:\proj\mri\scripts\train.py", line 39, in <module>
+    main()
+  File "E:\proj\mri\scripts\train.py", line 29, in main
+    best = tr.train()
+           ^^^^^^^^^^
+  File "E:\proj\mri\src\training\trainer.py", line 147, in train
+    for i, (x, y) in enumerate(loader):
+                     ^^^^^^^^^^^^^^^^^
+  File "E:\proj\mri\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 741, in __next__
+    data = self._next_data()
+           ^^^^^^^^^^^^^^^^^
+  File "E:\proj\mri\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1548, in _next_data
+    return self._process_data(data, worker_id)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\mri\.venv\Lib\site-packages\torch\utils\data\dataloader.py", line 1586, in _process_data
+    data.reraise()
+  File "E:\proj\mri\.venv\Lib\site-packages\torch\_utils.py", line 784, in reraise
+    raise RuntimeError(msg) from None
+RuntimeError: Caught MemoryError in DataLoader worker process 2.
+Original Traceback (most recent call last):
+  File "E:\proj\mri\.venv\Lib\site-packages\torch\utils\data\_utils\worker.py", line 358, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\proj\mri\.venv\Lib\site-packages\torch\utils\data\_utils\fetch.py", line 54, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+            ~~~~~~~~~~~~^^^^^
+  File "E:\proj\mri\src\data\dataset.py", line 83, in __getitem__
+    x = context_stack(img, z, self.context).astype(np.float32)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 1.69 MiB for an array with shape (12, 192, 192) and data type float32
+
+[E4_swinunet_tsa_text] params=8.94M device=cuda steps/epoch=188 val_cases=25
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:837.)
+  rec["tsa_gates"] = [float(torch.tanh(g)) for g in (self.model.tsa3.gate_attn, self.model.tsa3.gate_ff,
+ep   0 loss 1.0602 vloss 0.9529 | val Dice WT 0.766 TC 0.486 ET 0.251 mean 0.5008 * | 61s mem 1.22GB
+ep   1 loss 0.8937 vloss 0.7887 | val Dice WT 0.860 TC 0.718 ET 0.635 mean 0.7378 * | 59s mem 1.21GB
+ep   2 loss 0.7326 vloss 0.6141 | val Dice WT 0.889 TC 0.759 ET 0.644 mean 0.7641 * | 59s mem 1.21GB
+ep   3 loss 0.5562 vloss 0.4429 | val Dice WT 0.890 TC 0.779 ET 0.628 mean 0.7655 * | 59s mem 1.21GB
+ep   4 loss 0.3839 vloss 0.2751 | val Dice WT 0.881 TC 0.745 ET 0.823 mean 0.8163 * | 58s mem 1.21GB
+ep   5 loss 0.2293 vloss 0.1770 | val Dice WT 0.893 TC 0.799 ET 0.834 mean 0.8421 * | 58s mem 1.21GB
+ep   6 loss 0.1911 vloss 0.1633 | val Dice WT 0.901 TC 0.782 ET 0.825 mean 0.8362 | 59s mem 1.21GB
+ep   7 loss 0.1699 vloss 0.1650 | val Dice WT 0.904 TC 0.768 ET 0.833 mean 0.8348 | 58s mem 1.21GB
+ep   8 loss 0.1670 vloss 0.1474 | val Dice WT 0.904 TC 0.793 ET 0.838 mean 0.8454 * | 58s mem 1.21GB
+ep   9 loss 0.1587 vloss 0.1515 | val Dice WT 0.895 TC 0.785 ET 0.791 mean 0.8237 | 58s mem 1.21GB
+ep  10 loss 0.1527 vloss 0.1364 | val Dice WT 0.904 TC 0.821 ET 0.841 mean 0.8550 * | 59s mem 1.21GB
+ep  11 loss 0.1553 vloss 0.1312 | val Dice WT 0.908 TC 0.823 ET 0.839 mean 0.8566 * | 58s mem 1.21GB
+ep  12 loss 0.1444 vloss 0.1372 | val Dice WT 0.904 TC 0.807 ET 0.793 mean 0.8346 | 57s mem 1.21GB
+ep  13 loss 0.1458 vloss 0.1512 | val Dice WT 0.902 TC 0.803 ET 0.795 mean 0.8334 | 57s mem 1.21GB
+ep  14 loss 0.1425 vloss 0.1345 | val Dice WT 0.904 TC 0.820 ET 0.845 mean 0.8563 | 58s mem 1.21GB
+ep  15 loss 0.1466 vloss 0.1362 | val Dice WT 0.907 TC 0.816 ET 0.827 mean 0.8497 | 58s mem 1.21GB
+ep  16 loss 0.1385 vloss 0.1297 | val Dice WT 0.906 TC 0.824 ET 0.801 mean 0.8435 | 57s mem 1.21GB
+ep  17 loss 0.1373 vloss 0.1265 | val Dice WT 0.907 TC 0.824 ET 0.803 mean 0.8449 | 57s mem 1.21GB
+ep  18 loss 0.1409 vloss 0.1269 | val Dice WT 0.911 TC 0.814 ET 0.842 mean 0.8556 | 58s mem 1.21GB
+ep  19 loss 0.1414 vloss 0.1444 | val Dice WT 0.908 TC 0.792 ET 0.831 mean 0.8436 | 57s mem 1.21GB
+Early stopping at epoch 19
+{
+  "name": "E4_swinunet_tsa_text",
+  "best_val_mean_dice": 0.8566110061151457,
+  "params": 8937713,
+  "epochs_run": 20,
+  "wall_time_s_this_session": 1676.3050200939178,
+  "total_train_time_s": 1667.3175678253174
+}

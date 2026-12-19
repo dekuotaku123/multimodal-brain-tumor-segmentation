@@ -1,0 +1,52 @@
+{
+  "data": {
+    "cache_dir": "data_cache",
+    "split": "configs/split.json",
+    "context": 1,
+    "crop": 192
+  },
+  "train": {
+    "seed": 42,
+    "epochs": 40,
+    "samples_per_epoch": 6000,
+    "tumor_fraction": 0.6,
+    "batch_size": 16,
+    "grad_accum": 2,
+    "lr": 0.0003,
+    "weight_decay": 0.0001,
+    "warmup_steps": 200,
+    "grad_clip": 1.0,
+    "patience": 8,
+    "val_cases": 25,
+    "num_workers": 0,
+    "loader": "threads",
+    "loader_threads": 8,
+    "amp": true
+  },
+  "loss": {
+    "name": "dice_focal",
+    "lambda_dice": 1.0,
+    "lambda_focal": 1.0,
+    "gamma": 2.0
+  },
+  "name": "E4_swinunet_tsa_text",
+  "model": {
+    "name": "swin_unet",
+    "embed_dim": 48,
+    "depths": [
+      2,
+      2,
+      2,
+      2
+    ],
+    "heads": [
+      3,
+      6,
+      12,
+      24
+    ],
+    "window": 6,
+    "drop_path": 0.1,
+    "tsa": "text"
+  }
+}

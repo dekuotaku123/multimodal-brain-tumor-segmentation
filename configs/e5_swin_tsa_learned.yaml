@@ -1,0 +1,4 @@
+# Matched control for E4: identical TSA module, but keys/values are learnable tokens with no text content.
+name: E5_swinunet_tsa_learned_notext
+model: {name: swin_unet, embed_dim: 48, depths: [2, 2, 2, 2], heads: [3, 6, 12, 24], window: 6, drop_path: 0.1, tsa: learned}
+loss: {name: dice_focal, lambda_dice: 1.0, lambda_focal: 1.0, gamma: 2.0}

@@ -1,0 +1,8 @@
+{
+  "name": "E1_unet_dicebce",
+  "best_val_mean_dice": 0.8480701209931851,
+  "params": 8117187,
+  "epochs_run": 15,
+  "wall_time_s_this_session": 1048.9552261829376,
+  "total_train_time_s": 1497.5510025024414
+}

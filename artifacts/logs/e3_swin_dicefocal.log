@@ -1,0 +1,100 @@
+[E3_swinunet_dicefocal] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep   0 loss 1.0706 vloss 0.9671 | val Dice WT 0.723 TC 0.458 ET 0.560 mean 0.5804 * | 128s mem 1.15GB
+ep   1 loss 0.9050 vloss 0.7835 | val Dice WT 0.880 TC 0.620 ET 0.696 mean 0.7322 * | 182s mem 1.15GB
+ep   2 loss 0.6925 vloss 0.5207 | val Dice WT 0.884 TC 0.726 ET 0.814 mean 0.8081 * | 107s mem 1.15GB
+ep   3 loss 0.4183 vloss 0.2537 | val Dice WT 0.885 TC 0.779 ET 0.810 mean 0.8244 * | 71s mem 1.15GB
+ep   4 loss 0.2360 vloss 0.2172 | val Dice WT 0.875 TC 0.733 ET 0.797 mean 0.8015 | 85s mem 1.15GB
+ep   5 loss 0.1918 vloss 0.1592 | val Dice WT 0.894 TC 0.789 ET 0.839 mean 0.8406 * | 171s mem 1.15GB
+ep   6 loss 0.1796 vloss 0.1594 | val Dice WT 0.899 TC 0.792 ET 0.838 mean 0.8427 * | 107s mem 1.15GB
+ep   7 loss 0.1646 vloss 0.1561 | val Dice WT 0.899 TC 0.784 ET 0.797 mean 0.8267 | 110s mem 1.15GB
+ep   8 loss 0.1634 vloss 0.1534 | val Dice WT 0.899 TC 0.790 ET 0.840 mean 0.8430 * | 103s mem 1.15GB
+ep   9 loss 0.1575 vloss 0.1577 | val Dice WT 0.896 TC 0.764 ET 0.780 mean 0.8134 | 79s mem 1.15GB
+ep  10 loss 0.1509 vloss 0.1378 | val Dice WT 0.908 TC 0.818 ET 0.838 mean 0.8548 * | 224s mem 1.15GB
+ep  11 loss 0.1522 vloss 0.1355 | val Dice WT 0.906 TC 0.839 ET 0.820 mean 0.8551 * | 110s mem 1.15GB
+ep  12 loss 0.1430 vloss 0.1320 | val Dice WT 0.909 TC 0.816 ET 0.831 mean 0.8519 | 103s mem 1.15GB
+ep  13 loss 0.1453 vloss 0.1355 | val Dice WT 0.909 TC 0.833 ET 0.834 mean 0.8586 * | 113s mem 1.15GB
+ep  14 loss 0.1396 vloss 0.1348 | val Dice WT 0.913 TC 0.810 ET 0.807 mean 0.8430 | 102s mem 1.15GB
+ep  15 loss 0.1423 vloss 0.1327 | val Dice WT 0.911 TC 0.829 ET 0.826 mean 0.8551 | 110s mem 1.15GB
+ep  16 loss 0.1361 vloss 0.1290 | val Dice WT 0.911 TC 0.830 ET 0.805 mean 0.8485 | 101s mem 1.15GB
+ep  17 loss 0.1357 vloss 0.1292 | val Dice WT 0.909 TC 0.846 ET 0.800 mean 0.8514 | 224s mem 1.15GB
+ep  18 loss 0.1396 vloss 0.1237 | val Dice WT 0.914 TC 0.834 ET 0.802 mean 0.8505 | 124s mem 1.15GB
+ep  19 loss 0.1376 vloss 0.1295 | val Dice WT 0.911 TC 0.816 ET 0.796 mean 0.8408 | 124s mem 1.15GB
+ep  20 loss 0.1341 vloss 0.1287 | val Dice WT 0.912 TC 0.823 ET 0.804 mean 0.8460 | 105s mem 1.15GB
+ep  21 loss 0.1325 vloss 0.1290 | val Dice WT 0.915 TC 0.825 ET 0.842 mean 0.8605 * | 120s mem 1.15GB
+ep  22 loss 0.1310 vloss 0.1409 | val Dice WT 0.912 TC 0.812 ET 0.815 mean 0.8462 | 124s mem 1.15GB
+ep  23 loss 0.1325 vloss 0.1260 | val Dice WT 0.912 TC 0.841 ET 0.834 mean 0.8624 * | 118s mem 1.15GB
+ep  24 loss 0.1294 vloss 0.1234 | val Dice WT 0.908 TC 0.854 ET 0.839 mean 0.8669 * | 101s mem 1.15GB
+ep  25 loss 0.1285 vloss 0.1333 | val Dice WT 0.913 TC 0.819 ET 0.793 mean 0.8418 | 116s mem 1.15GB
+Unhandled exception caught in c10/util/AbortHandler.h
+00007FFAF51DDA4600007FFAF51D3930 torch_python.dll!torch::autograd::THPCppFunction_requires_grad [<unknown file> @ <unknown line number>]
+00007FFBA424218700007FFBA4242170 ucrtbase.dll!terminate [<unknown file> @ <unknown line number>]
+00007FFB9DAC1911 <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFB9DAC218F <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFB9DAC21E9 <unknown symbol address> VCRUNTIME140_1.dll!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFB9DAC401900007FFB9DAC3F70 VCRUNTIME140_1.dll!_CxxFrameHandler4 [<unknown file> @ <unknown line number>]
+00007FFBA6DDAB4F00007FFBA6DDAAB0 ntdll.dll!_chkstk [<unknown file> @ <unknown line number>]
+00007FFBA6D3699500007FFBA6D36340 ntdll.dll!RtlWow64GetCurrentMachine [<unknown file> @ <unknown line number>]
+00007FFBA6C89F3D00007FFBA6C89DB0 ntdll.dll!RtlRaiseException [<unknown file> @ <unknown line number>]
+00007FFBA43D56CA00007FFBA43D5640 KERNELBASE.dll!RaiseException [<unknown file> @ <unknown line number>]
+00007FFB99AE526700007FFB99AE51D0 VCRUNTIME140.dll!CxxThrowException [<unknown file> @ <unknown line number>]
+00007FFB930D5D5B00007FFB930D5BE0 c10_cuda.dll!c10::cuda::c10_cuda_check_implementation [<unknown file> @ <unknown line number>]
+00007FF9A7F57D3000007FF9A7F51DD0 torch_cuda.dll!torch::cuda::CUDAPluggableAllocator::CUDAPluggableAllocator::enable [<unknown file> @ <unknown line number>]
+00007FF9A7F5835500007FF9A7F51DD0 torch_cuda.dll!torch::cuda::CUDAPluggableAllocator::CUDAPluggableAllocator::enable [<unknown file> @ <unknown line number>]
+00007FF9A7F54E3900007FF9A7F51DD0 torch_cuda.dll!torch::cuda::CUDAPluggableAllocator::CUDAPluggableAllocator::enable [<unknown file> @ <unknown line number>]
+00007FFB944CB5CD00007FFB944CB550 c10.dll!c10::StorageImpl::~StorageImpl [<unknown file> @ <unknown line number>]
+00007FFB944CBC1700007FFB944CB9B0 c10.dll!c10::VariableVersion::operator= [<unknown file> @ <unknown line number>]
+00007FFB944ED5E600007FFB944ED570 c10.dll!c10::TensorImpl::~TensorImpl [<unknown file> @ <unknown line number>]
+00007FF9DD40412500007FF9DD402B20 torch_cpu.dll!at::DynamicLibrary::sym [<unknown file> @ <unknown line number>]
+00007FF9DD39A55800007FF9DD39A510 torch_cpu.dll!at::Tensor::operator= [<unknown file> @ <unknown line number>]
+00007FFAF529B5D900007FFAF5270310 torch_python.dll!torch::autograd::registerFunctionPreHook [<unknown file> @ <unknown line number>]
+00007FFB47F2255D00007FFB47F21B58 python312.dll!PyErr_Restore [<unknown file> @ <unknown line number>]
+00007FFB47F2375600007FFB47F21B58 python312.dll!PyErr_Restore [<unknown file> @ <unknown line number>]
+00007FFB47F2590800007FFB47F253A0 python312.dll!PyUnicode_New [<unknown file> @ <unknown line number>]
+00007FFB47F008DE00007FFB47F00844 python312.dll!PyTrash_begin [<unknown file> @ <unknown line number>]
+00007FFB47F37A3800007FFB47F32610 python312.dll!PyEval_EvalFrameDefault [<unknown file> @ <unknown line number>]
+00007FFB47EE81E400007FFB47EE7E60 python312.dll!PyObject_ClearManagedDict [<unknown file> @ <unknown line number>]
+00007FFB47EE6B6600007FFB47EE6AB0 python312.dll!PyEval_EvalCode [<unknown file> @ <unknown line number>]
+00007FFB47F9E83800007FFB47F9DF2C python312.dll!Py_SourceAsString [<unknown file> @ <unknown line number>]
+00007FFB47F9EA7000007FFB47F9E874 python312.dll!PyModule_ClearDict [<unknown file> @ <unknown line number>]
+00007FFB47F7A5D400007FFB47F7A4D8 python312.dll!PyDict_DelItemString [<unknown file> @ <unknown line number>]
+00007FFB47F7A43200007FFB47F7A30C python312.dll!PyRun_SimpleFileObject [<unknown file> @ <unknown line number>]
+00007FFB47F7CD1900007FFB47F7CCCC python312.dll!PyRun_AnyFileObject [<unknown file> @ <unknown line number>]
+00007FFB47F7CEEA00007FFB47F7CDD0 python312.dll!PyEval_MakePendingCalls [<unknown file> @ <unknown line number>]
+00007FFB47F7CBEB00007FFB47F7C988 python312.dll!PyErr_SetExcFromWindowsErrWithFilenameObjects [<unknown file> @ <unknown line number>]
+00007FFB47ED8F1B00007FFB47ED891C python312.dll!PyMem_GetAllocator [<unknown file> @ <unknown line number>]
+00007FFB47ED870000007FFB47ED86E8 python312.dll!Py_RunMain [<unknown file> @ <unknown line number>]
+00007FFB47ED86E300007FFB47ED86B8 python312.dll!Py_Main [<unknown file> @ <unknown line number>]
+00007FF6F6651230 <unknown symbol address> python.exe!<unknown symbol> [<unknown file> @ <unknown line number>]
+00007FFBA658DDA700007FFBA658DD90 KERNEL32.DLL!BaseThreadInitThunk [<unknown file> @ <unknown line number>]
+00007FFBA6D39C6C00007FFBA6D39C40 ntdll.dll!RtlUserThreadStart [<unknown file> @ <unknown line number>]
+
+Resumed from epoch 25 (best=0.8669)
+[E3_swinunet_dicefocal] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep  26 loss 0.1262 vloss 0.1255 | val Dice WT 0.914 TC 0.850 ET 0.843 mean 0.8694 * | 143s mem 1.15GB
+Resumed from epoch 26 (best=0.8694)
+[E3_swinunet_dicefocal] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep  27 loss 0.1240 vloss 0.1235 | val Dice WT 0.910 TC 0.841 ET 0.807 mean 0.8527 | 165s mem 1.15GB
+ep  28 loss 0.1199 vloss 0.1304 | val Dice WT 0.912 TC 0.829 ET 0.798 mean 0.8463 | 178s mem 1.15GB
+ep  29 loss 0.1229 vloss 0.1273 | val Dice WT 0.912 TC 0.837 ET 0.848 mean 0.8658 | 189s mem 1.15GB
+ep  30 loss 0.1211 vloss 0.1234 | val Dice WT 0.915 TC 0.852 ET 0.845 mean 0.8706 * | 182s mem 1.15GB
+ep  31 loss 0.1217 vloss 0.1225 | val Dice WT 0.915 TC 0.850 ET 0.804 mean 0.8564 | 176s mem 1.15GB
+ep  32 loss 0.1185 vloss 0.1229 | val Dice WT 0.915 TC 0.851 ET 0.847 mean 0.8711 * | 193s mem 1.15GB
+ep  33 loss 0.1176 vloss 0.1249 | val Dice WT 0.915 TC 0.842 ET 0.845 mean 0.8673 | 179s mem 1.15GB
+ep  34 loss 0.1217 vloss 0.1243 | val Dice WT 0.915 TC 0.846 ET 0.845 mean 0.8687 | 180s mem 1.15GB
+ep  35 loss 0.1204 vloss 0.1230 | val Dice WT 0.914 TC 0.850 ET 0.845 mean 0.8699 | 167s mem 1.15GB
+Resumed from epoch 35 (best=0.8711)
+[E3_swinunet_dicefocal] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep  36 loss 0.1215 vloss 0.1234 | val Dice WT 0.915 TC 0.849 ET 0.807 mean 0.8570 | 136s mem 1.15GB
+Resumed from epoch 36 (best=0.8711)
+[E3_swinunet_dicefocal] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep  37 loss 0.1218 vloss 0.1236 | val Dice WT 0.914 TC 0.848 ET 0.846 mean 0.8692 | 133s mem 1.15GB
+ep  38 loss 0.1225 vloss 0.1239 | val Dice WT 0.914 TC 0.848 ET 0.846 mean 0.8695 | 140s mem 1.15GB
+ep  39 loss 0.1180 vloss 0.1240 | val Dice WT 0.915 TC 0.848 ET 0.846 mean 0.8692 | 172s mem 1.15GB
+{
+  "name": "E3_swinunet_dicefocal",
+  "best_val_mean_dice": 0.8710841036450107,
+  "params": 7012717,
+  "epochs_run": 40,
+  "wall_time_s_this_session": 561.915050983429,
+  "total_train_time_s": 7414.72903418541
+}

@@ -1,0 +1,3 @@
+name: E1_unet_dicebce
+model: {name: unet, base: 32, levels: 5}
+loss: {name: dice_bce}

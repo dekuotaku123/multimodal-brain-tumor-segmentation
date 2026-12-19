@@ -1,0 +1,8 @@
+{
+  "name": "E3_swinunet_dicefocal",
+  "best_val_mean_dice": 0.8710841036450107,
+  "params": 7012717,
+  "epochs_run": 40,
+  "wall_time_s_this_session": 561.915050983429,
+  "total_train_time_s": 7414.72903418541
+}

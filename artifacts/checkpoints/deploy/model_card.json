@@ -1,0 +1,8 @@
+{
+  "source_checkpoint": "artifacts/checkpoints/E3_swinunet_dicefocal/best.pt",
+  "experiment": "E3_swinunet_dicefocal",
+  "epoch": 32,
+  "best_val_mean_dice": 0.8710841036450107,
+  "sha256": "98e9cf78f21342e428720c03351b401b3b6eebfcf3d72817787c780fd4a5654e",
+  "size_mb": 26.8
+}

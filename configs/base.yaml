@@ -1,0 +1,25 @@
+# Shared defaults; experiment files override keys (deep merge).
+data:
+  cache_dir: data_cache
+  split: configs/split.json
+  context: 1          # 2.5D: 1 neighbour each side -> 3 slices x 4 modalities = 12 channels
+  crop: 192           # in-plane crop (brain bbox centred) of the 240x240 grid
+train:
+  seed: 42
+  epochs: 40
+  samples_per_epoch: 6000   # slices drawn per epoch (re-sampled every epoch)
+  tumor_fraction: 0.6       # fraction of drawn slices containing tumour
+  batch_size: 16
+  grad_accum: 2             # effective batch 32
+  lr: 3.0e-4
+  weight_decay: 1.0e-4
+  warmup_steps: 200
+  grad_clip: 1.0
+  patience: 8               # early stopping on val mean Dice (epochs)
+  val_cases: 25             # fixed random subset of the val split used per epoch
+  num_workers: 0            # only used by loader=dataloader
+  loader: threads           # background-thread batch prefetch + GPU augmentation (E4, E5, E2); E1/E3 used CPU aug
+  loader_threads: 8
+  amp: true                 # bf16 autocast
+loss:
+  name: dice_bce

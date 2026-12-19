@@ -1,0 +1,47 @@
+[E2_swinunet_dicebce] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep   0 loss 1.4719 vloss 1.2464 | val Dice WT 0.696 TC 0.455 ET 0.605 mean 0.5855 * | 81s mem 1.15GB
+ep   1 loss 1.0668 vloss 0.8709 | val Dice WT 0.860 TC 0.543 ET 0.725 mean 0.7094 * | 79s mem 1.15GB
+ep   2 loss 0.7496 vloss 0.5551 | val Dice WT 0.871 TC 0.761 ET 0.755 mean 0.7953 * | 76s mem 1.15GB
+ep   3 loss 0.4481 vloss 0.2781 | val Dice WT 0.884 TC 0.781 ET 0.817 mean 0.8275 * | 66s mem 1.15GB
+ep   4 loss 0.2636 vloss 0.2317 | val Dice WT 0.883 TC 0.729 ET 0.801 mean 0.8041 | 75s mem 1.15GB
+ep   5 loss 0.2110 vloss 0.1761 | val Dice WT 0.898 TC 0.779 ET 0.833 mean 0.8367 * | 79s mem 1.15GB
+ep   6 loss 0.1921 vloss 0.1765 | val Dice WT 0.895 TC 0.771 ET 0.822 mean 0.8291 | 78s mem 1.15GB
+ep   7 loss 0.1747 vloss 0.1706 | val Dice WT 0.905 TC 0.762 ET 0.828 mean 0.8320 | 74s mem 1.15GB
+ep   8 loss 0.1702 vloss 0.1596 | val Dice WT 0.899 TC 0.782 ET 0.836 mean 0.8391 * | 74s mem 1.15GB
+ep   9 loss 0.1632 vloss 0.1602 | val Dice WT 0.900 TC 0.759 ET 0.788 mean 0.8157 | 76s mem 1.15GB
+ep  10 loss 0.1575 vloss 0.1448 | val Dice WT 0.907 TC 0.802 ET 0.798 mean 0.8356 | 78s mem 1.15GB
+Resumed from epoch 10 (best=0.8391)
+[E2_swinunet_dicebce] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep  11 loss 0.1571 vloss 0.1397 | val Dice WT 0.905 TC 0.804 ET 0.835 mean 0.8479 * | 83s mem 1.15GB
+ep  12 loss 0.1466 vloss 0.1444 | val Dice WT 0.908 TC 0.800 ET 0.826 mean 0.8447 | 79s mem 1.15GB
+ep  13 loss 0.1491 vloss 0.1488 | val Dice WT 0.907 TC 0.804 ET 0.812 mean 0.8410 | 69s mem 1.15GB
+ep  14 loss 0.1430 vloss 0.1441 | val Dice WT 0.905 TC 0.804 ET 0.840 mean 0.8495 * | 64s mem 1.15GB
+ep  15 loss 0.1463 vloss 0.1473 | val Dice WT 0.904 TC 0.806 ET 0.819 mean 0.8428 | 62s mem 1.15GB
+ep  16 loss 0.1413 vloss 0.1328 | val Dice WT 0.897 TC 0.820 ET 0.800 mean 0.8388 | 63s mem 1.15GB
+ep  17 loss 0.1401 vloss 0.1381 | val Dice WT 0.906 TC 0.822 ET 0.834 mean 0.8542 * | 63s mem 1.15GB
+ep  18 loss 0.1430 vloss 0.1406 | val Dice WT 0.911 TC 0.801 ET 0.833 mean 0.8484 | 57s mem 1.15GB
+ep  19 loss 0.1405 vloss 0.1385 | val Dice WT 0.907 TC 0.809 ET 0.830 mean 0.8486 | 74s mem 1.15GB
+ep  20 loss 0.1367 vloss 0.1383 | val Dice WT 0.910 TC 0.820 ET 0.840 mean 0.8569 * | 108s mem 1.15GB
+ep  21 loss 0.1348 vloss 0.1434 | val Dice WT 0.909 TC 0.816 ET 0.830 mean 0.8514 | 107s mem 1.15GB
+ep  22 loss 0.1339 vloss 0.1436 | val Dice WT 0.911 TC 0.820 ET 0.816 mean 0.8492 | 73s mem 1.15GB
+ep  23 loss 0.1344 vloss 0.1373 | val Dice WT 0.909 TC 0.813 ET 0.826 mean 0.8494 | 78s mem 1.15GB
+ep  24 loss 0.1320 vloss 0.1303 | val Dice WT 0.908 TC 0.840 ET 0.842 mean 0.8631 * | 78s mem 1.15GB
+ep  25 loss 0.1310 vloss 0.1398 | val Dice WT 0.912 TC 0.821 ET 0.829 mean 0.8542 | 75s mem 1.15GB
+ep  26 loss 0.1291 vloss 0.1438 | val Dice WT 0.909 TC 0.825 ET 0.833 mean 0.8558 | 77s mem 1.15GB
+ep  27 loss 0.1266 vloss 0.1354 | val Dice WT 0.910 TC 0.820 ET 0.843 mean 0.8573 | 76s mem 1.15GB
+ep  28 loss 0.1219 vloss 0.1456 | val Dice WT 0.909 TC 0.805 ET 0.829 mean 0.8477 | 76s mem 1.15GB
+ep  29 loss 0.1252 vloss 0.1372 | val Dice WT 0.909 TC 0.831 ET 0.838 mean 0.8595 | 77s mem 1.15GB
+Resumed from epoch 29 (best=0.8631)
+[E2_swinunet_dicebce] params=7.01M device=cuda steps/epoch=188 val_cases=25
+ep  30 loss 0.1237 vloss 0.1371 | val Dice WT 0.914 TC 0.828 ET 0.836 mean 0.8592 | 86s mem 1.15GB
+ep  31 loss 0.1237 vloss 0.1375 | val Dice WT 0.914 TC 0.827 ET 0.838 mean 0.8596 | 77s mem 1.15GB
+ep  32 loss 0.1199 vloss 0.1372 | val Dice WT 0.913 TC 0.827 ET 0.837 mean 0.8591 | 106s mem 1.15GB
+Early stopping at epoch 32
+{
+  "name": "E2_swinunet_dicebce",
+  "best_val_mean_dice": 0.8630898293349341,
+  "params": 7012717,
+  "epochs_run": 33,
+  "wall_time_s_this_session": 413.1503381729126,
+  "total_train_time_s": 3804.7799446582794
+}

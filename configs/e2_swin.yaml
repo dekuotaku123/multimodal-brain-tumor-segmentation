@@ -1,0 +1,3 @@
+name: E2_swinunet_dicebce
+model: {name: swin_unet, embed_dim: 48, depths: [2, 2, 2, 2], heads: [3, 6, 12, 24], window: 6, drop_path: 0.1}
+loss: {name: dice_bce}

@@ -1,0 +1,21 @@
+Resumed from epoch 4 (best=0.8448)
+[E1_unet_dicebce] params=8.12M device=cuda steps/epoch=188 val_cases=25
+ep   5 loss 0.1854 vloss 0.1577 | val Dice WT 0.907 TC 0.814 ET 0.807 mean 0.8426 | 115s mem 1.20GB
+ep   6 loss 0.1703 vloss 0.1528 | val Dice WT 0.905 TC 0.808 ET 0.831 mean 0.8481 * | 66s mem 1.20GB
+ep   7 loss 0.1546 vloss 0.1623 | val Dice WT 0.903 TC 0.767 ET 0.786 mean 0.8190 | 58s mem 1.20GB
+ep   8 loss 0.1550 vloss 0.1471 | val Dice WT 0.909 TC 0.809 ET 0.810 mean 0.8426 | 49s mem 1.20GB
+ep   9 loss 0.1486 vloss 0.1470 | val Dice WT 0.897 TC 0.792 ET 0.784 mean 0.8244 | 51s mem 1.20GB
+ep  10 loss 0.1417 vloss 0.1337 | val Dice WT 0.909 TC 0.818 ET 0.805 mean 0.8440 | 52s mem 1.20GB
+ep  11 loss 0.1427 vloss 0.1337 | val Dice WT 0.908 TC 0.816 ET 0.797 mean 0.8404 | 52s mem 1.20GB
+ep  12 loss 0.1323 vloss 0.1345 | val Dice WT 0.910 TC 0.821 ET 0.799 mean 0.8435 | 73s mem 1.20GB
+ep  13 loss 0.1347 vloss 0.1413 | val Dice WT 0.905 TC 0.815 ET 0.795 mean 0.8382 | 51s mem 1.20GB
+ep  14 loss 0.1292 vloss 0.1427 | val Dice WT 0.916 TC 0.797 ET 0.794 mean 0.8358 | 51s mem 1.20GB
+Early stopping at epoch 14
+{
+  "name": "E1_unet_dicebce",
+  "best_val_mean_dice": 0.8480701209931851,
+  "params": 8117187,
+  "epochs_run": 15,
+  "wall_time_s_this_session": 1048.9552261829376,
+  "total_train_time_s": 1497.5510025024414
+}

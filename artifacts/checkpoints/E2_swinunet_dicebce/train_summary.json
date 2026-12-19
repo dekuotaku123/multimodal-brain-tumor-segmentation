@@ -1,0 +1,8 @@
+{
+  "name": "E2_swinunet_dicebce",
+  "best_val_mean_dice": 0.8630898293349341,
+  "params": 7012717,
+  "epochs_run": 33,
+  "wall_time_s_this_session": 413.1503381729126,
+  "total_train_time_s": 3804.7799446582794
+}

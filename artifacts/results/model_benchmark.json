@@ -1,0 +1,33 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "torch": "2.11.0+cu128",
+  "results": [
+    {
+      "model": "UNet2D(base32)",
+      "params_M": 8.117,
+      "batch": 16,
+      "train_step_s": 0.1139,
+      "train_slices_per_s": 140.5,
+      "infer_slices_per_s": 432.5,
+      "peak_mem_GB": 1.17
+    },
+    {
+      "model": "SwinUNet",
+      "params_M": 7.013,
+      "batch": 16,
+      "train_step_s": 0.1308,
+      "train_slices_per_s": 122.3,
+      "infer_slices_per_s": 445.3,
+      "peak_mem_GB": 1.12
+    },
+    {
+      "model": "SwinUNet+TSA(text)",
+      "params_M": 8.938,
+      "batch": 16,
+      "train_step_s": 0.128,
+      "train_slices_per_s": 125.0,
+      "infer_slices_per_s": 429.3,
+      "peak_mem_GB": 1.17
+    }
+  ]
+}
