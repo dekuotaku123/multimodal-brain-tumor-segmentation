@@ -4,7 +4,7 @@ A research and educational prototype that segments glioma sub-regions from multi
 
 > **Not a medical device.** The model was trained and evaluated only on public research data. Its outputs are research predictions, not diagnoses.
 
-**Demo video:** [watch on Google Drive](DRIVE_LINK_HERE) (1920×1080, 2:40) is a screen recording of the real app running the deployed E3 model on held-out test patient BRATS_004. It was recorded with `scripts/demo/record.mjs` and assembled with `scripts/demo/build_video.mjs`. The inference wait is shortened in the edit.
+**Demo video:** [watch on Google Drive](https://drive.google.com/file/d/1bcbxWD_xpdGQr46E1CmHl-7ZYOQrxVjH/view?usp=sharing) (1920×1080, 2:40) is a screen recording of the real app running the deployed E3 model on held-out test patient BRATS_004. It was recorded with `scripts/demo/record.mjs` and assembled with `scripts/demo/build_video.mjs`. The inference wait is shortened in the edit.
 
 ## Why it matters
 
