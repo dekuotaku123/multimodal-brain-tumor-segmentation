@@ -10,6 +10,7 @@ A research and educational prototype that segments glioma sub-regions from multi
 |---|---|
 | 🎬 **Demo video** (1920×1080, 2:40) | [Watch on Google Drive](https://drive.google.com/file/d/1bcbxWD_xpdGQr46E1CmHl-7ZYOQrxVjH/view?usp=sharing) |
 | 🧠 **Trained model** (weights, model card, test results) | [kaggle.com/models/dekuotaku/brain-tumor-swin-unet](https://www.kaggle.com/models/dekuotaku/brain-tumor-swin-unet) |
+| 📦 **Dataset** (MSD Task01_BrainTumour, 7.1 GB `.tar`, public, no login) | [Direct download](https://msd-for-monai.s3-us-west-2.amazonaws.com/Task01_BrainTumour.tar) · [Medical Segmentation Decathlon](http://medicaldecathlon.com/) · setup steps in [Data → training → evaluation](#data--training--evaluation) |
 | 💻 **Source code** | [github.com/dekuotaku123/multimodal-brain-tumor-segmentation](https://github.com/dekuotaku123/multimodal-brain-tumor-segmentation) |
 
 The demo is a screen recording of the real app running the deployed E3 model on held-out test patient BRATS_004, with the inference wait shortened. It was recorded with `scripts/demo/record.mjs` and `scripts/demo/build_video.mjs`.
@@ -190,7 +191,8 @@ pip install -r requirements.txt
 ### Data → training → evaluation
 ```bash
 # 1. download (7.1 GB, public) and verify
-curl -L -o data_raw/download/Task01_BrainTumour.tar https://msd-for-monai.s3-us-west-2.amazonaws.com/Task01_BrainTumour.tar
+mkdir -p data_raw/download
+curl -L -C - -o data_raw/download/Task01_BrainTumour.tar https://msd-for-monai.s3-us-west-2.amazonaws.com/Task01_BrainTumour.tar
 python scripts/verify_download.py data_raw/download/Task01_BrainTumour.tar dfd1b5a5df62dadb48cad3d347148c70-907 7608266240
 tar -xf data_raw/download/Task01_BrainTumour.tar -C data_raw --exclude='._*'
 # 2. preprocess + split
